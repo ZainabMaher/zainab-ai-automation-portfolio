@@ -323,7 +323,6 @@ Connect It to the World
 U7
 Make It Reliable
         ↓
-U8
 Engineer the Right Solution
 ```
 
