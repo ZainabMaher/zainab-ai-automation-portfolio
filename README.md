@@ -448,7 +448,7 @@ AI Automation | AI-Powered Solutions | Human-Centered Innovation
 
 > A smart university platform that brings courses, tasks, announcements and deadlines from Google Classroom into one Arabic RTL experience, with an AI assistant powered by n8n and Gemini.
 
-**[Open the full UniMate gallery and case study →](UniMate/README.md)**
+**[▶ Live Demo](https://yalla-campus-companion.lovable.app)** · **[Open the full UniMate case study →](UniMate/README.md)**
 
 <p align="center"><img src="UniMate/images/logo-light.png" alt="UniMate" width="420"></p>
 

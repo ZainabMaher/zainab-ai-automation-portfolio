@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  By <b>Zainab Alsersawi</b> · 4 November 2026
+  By <b>Zainab Alsersawi</b> · 4 November 2026<br>
+  <a href="https://yalla-campus-companion.lovable.app"><b>▶ Live Demo</b></a>
 </p>
 
 ---
@@ -102,30 +103,18 @@ The visual direction is a simple, organised Arabic RTL interface using the **Cai
   <sub>Tasks and deadlines imported from Google Classroom, with their status</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/tasks.png" alt="Tasks attachment" width="860"><br>
-  <sub>Tasks view</sub>
-</p>
 
 <p align="center">
   <img src="images/app-calendar.jpg" alt="Academic calendar" width="860"><br>
   <sub>Academic calendar</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/calendar.png" alt="Calendar attachment" width="860"><br>
-  <sub>Calendar view</sub>
-</p>
 
 <p align="center">
   <img src="images/app-settings.jpg" alt="Settings and connection" width="860"><br>
   <sub>Settings, connection and sync</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/settings.png" alt="Settings attachment" width="860"><br>
-  <sub>Settings view</sub>
-</p>
 
 ## Technical Architecture
 
@@ -145,20 +134,12 @@ UniMate connects to the student's Google Classroom account and syncs courses, ta
   <sub>Google Classroom connected</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/google-classroom-link.png" alt="Linking Google Classroom" width="760"><br>
-  <sub>Linking the Google Classroom account</sub>
-</p>
 
 <p align="center">
   <img src="images/sync-status.png" alt="Connection and sync status" width="420"><br>
   <sub>Connection and sync status</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/last-sync.png" alt="Last sync time" width="420"><br>
-  <sub>Last sync time</sub>
-</p>
 
 ## Database and Data Management
 
@@ -169,10 +150,6 @@ Supabase stores users, courses, tasks and assistant conversations, keeping each 
   <sub>Supabase Table Editor</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/supabase-tables-attachment.png" alt="Supabase tables" width="760"><br>
-  <sub>Database tables</sub>
-</p>
 
 ### Privacy
 
@@ -183,10 +160,6 @@ Row Level Security policies ensure no user can reach another user's data, and Go
   <sub>Row Level Security policies</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/supabase-rls-attachment.png" alt="RLS attachment" width="860"><br>
-  <sub>RLS policies</sub>
-</p>
 
 ## The AI Assistant
 
@@ -197,15 +170,7 @@ The student asks in ordinary language, for example "What tasks do I have tomorro
   <sub>Conversation with the AI assistant</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/assistant-task-question.png" alt="Asking the assistant about a task" width="760"><br>
-  <sub>Asking the assistant about a task</sub>
-</p>
 
-<p align="center">
-  <img src="attachments/assistant-workflow-reply.png" alt="Assistant workflow reply" width="760"><br>
-  <sub>The workflow reply inside the UniMate assistant</sub>
-</p>
 
 ## How the Assistant Works (n8n + Gemini)
 
@@ -216,10 +181,6 @@ The request is received, validated, and enriched with the student's context; Gem
   <sub>The n8n workflow</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/n8n-workflow-attachment.png" alt="n8n workflow attachment" width="900"><br>
-  <sub>Workflow overview</sub>
-</p>
 
 ## Prompt Engineering
 
@@ -230,10 +191,6 @@ The instructions require the assistant to answer in Arabic and only from the ava
   <sub>The Generate Answer node</sub>
 </p>
 
-<p align="center">
-  <img src="attachments/generate-answer-prompt.png" alt="Generate Answer prompt" width="900"><br>
-  <sub>The prompt inside Generate Answer</sub>
-</p>
 
 ## AI Output
 
@@ -255,15 +212,7 @@ The interfaces and sync were tested, and a test request was sent from Hoppscotch
   </tr>
 </table>
 
-<p align="center">
-  <img src="attachments/hoppscotch.png" alt="Hoppscotch attachment" width="760"><br>
-  <sub>Hoppscotch test</sub>
-</p>
 
-<p align="center">
-  <img src="attachments/task-1.png" alt="Task 1" width="760"><br>
-  <sub>Task 1</sub>
-</p>
 
 ## Responsible AI and Privacy
 
@@ -279,4 +228,4 @@ UniMate delivers a complete Arabic platform that unifies courses, tasks, deadlin
 
 ## Attachments
 
-All project attachments are shown in their relevant sections above and stored in the [attachments folder](attachments).
+The best screenshot for each section is shown above. All original attachments are stored in the [attachments folder](attachments).
