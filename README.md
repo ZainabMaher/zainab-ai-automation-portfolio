@@ -84,41 +84,6 @@ The projects demonstrate my progression from understanding real-world work to de
 
 ---
 
-# ⭐ Featured Projects
-
-> Every unit and project below is linked — click any project to open its full case study.
-
-## [U1 — Process & Data Thinking](01-Process%20%26%20Data%20Thinking)
-
-- 🔗 [Course Project — AI Client Intake & Request Routing System](01-Process%20%26%20Data%20Thinking/Course-Project)
-- 🔗 [Independent Project — Library Borrowing & Reservation Tracker](01-Process%20%26%20Data%20Thinking/Independent-Project)
-
-## [U2 — AI-Powered Solution Building](02-System%20Thinking)
-
-- 🔗 [Course Project — SkillBridge Lite](02-System%20Thinking/Course-Project)
-- 🔗 [Independent Project — Personal Portfolio Website](02-System%20Thinking/Independent-Project)
-
-## [U3 — Quality Thinking](03-Evaluation%20%26%20Diagnostic%20Thinking)
-
-- 🔗 [Course Project — TaskBridge](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)
-- 🔗 [Independent Project — Concept Atlas · أطلس المفاهيم](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project)
-
-## [U4 — Knowledge Grounding](04-Grounding%20Thinking)
-
-- In progress
-
-## [U5 — Agent & Decision Thinking](05-Agent%20%26%20Decision%20Thinking)
-
-- 🔗 [Course Project — XYZ Real Estate Agent](05-Agent%20%26%20Decision%20Thinking/Course-Project)
-- 🔗 [Independent Project — Client Requests Agent](05-Agent%20%26%20Decision%20Thinking/Independent-Project)
-
-## 🌟 [UniMate — Featured Project](UniMate)
-
-- 🔗 [Full case study](UniMate/README.md)
-- ▶ [Live Demo](https://yalla-campus-companion.lovable.app)
-
----
-
 # 🧩 My Projects
 
 ## U1 — UNDERSTAND THE WORK
