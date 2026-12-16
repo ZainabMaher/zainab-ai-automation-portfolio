@@ -1,84 +1,415 @@
-# U4 — GROUND ITS KNOWLEDGE
+# 🚀 AI Automation Portfolio
 
-## Grounding Thinking
+> A professional portfolio documenting my journey in designing, building, testing, and improving AI-powered solutions.
 
-> A useful AI response is not enough. It should be supported by relevant, trustworthy information.
-
-In this unit, I move from evaluating whether a solution works to examining what its answers are based on. I explore how to connect AI-generated responses to reliable sources, retrieve relevant context, recognize unsupported claims, and manage situations where the available knowledge is incomplete.
-
-The goal is to build solutions that do not simply sound convincing, but provide answers grounded in verifiable information.
+**AI Automation | AI-Powered Solutions | Workflow Automation | AI Agents**
 
 ---
 
-## 🎯 Capability
+## 👩‍💻 About Me
 
-**Grounding Thinking**
+Hi, I'm Zainab Alsersawi, a Multimedia student and Graphic Designer from Gaza, Palestine.
 
-The ability to design and assess AI systems that use relevant knowledge sources, maintain a clear connection between evidence and generated answers, and acknowledge uncertainty when supporting information is unavailable.
+My background is in visual communication, graphic design, and creative problem-solving. I'm passionate about exploring how Artificial Intelligence and automation can transform ideas into practical solutions that solve real-world problems.
 
----
+I'm currently developing my skills in AI automation, AI-powered application building, workflow design, and AI agents. My goal is to combine my creative background with technical thinking to build useful, accessible, and human-centered digital solutions.
 
-## 🧠 What I Learned
+I believe AI is not just a tool for generating content. It can also help us design better systems, reduce repetitive work, organize information, and make technology more useful.
+### My Focus
 
-- **Knowledge Sources:** Identify appropriate information sources and assess their relevance and reliability.
-- **Retrieval-Augmented Generation (RAG):** Understand how retrieved context can support AI-generated responses.
-- **Context Selection:** Provide the model with information that is relevant to the user's question.
-- **Grounded Responses:** Check whether an answer is supported by the available source material.
-- **Hallucination Awareness:** Recognize answers that introduce claims not supported by the evidence.
-- **Knowledge Gaps:** Handle questions that cannot be answered confidently from the available information.
-- **Traceability:** Keep the relationship between source content and generated outputs clear enough to review.
+-  Graphic Design & Visual Communication
+-  Creative Design & Digital Art
+- AI Automation & Intelligent Workflows
+- System Integration & No-Code Solutions
+- AI Agents
+- Creative Problem-Solving & Human-Centered Technology
 
----
+### Connect With Me
 
-## 🛠️ Projects
-
-### 01 — Guided Project
-
-**TECHFIX: Arabic Computer-Troubleshooting Assistant**
-
-- **System Under Study:** A Dify Chatflow answering computer problems from a 4-file Arabic knowledge base.
-- **Grounding Focus:** Retrieval quality for Arabic, chunk size, and out-of-scope behaviour.
-- **Tools:** Dify, Knowledge Retrieval, GPT-5
-
-[Explore the Project](./Course-Project/) · [Published app](https://udify.app/chat/SvH33ximNaDd0cbE)
-
-### 02 — Independent Project
-
-**Palestinian Worker Rights Assistant**
-
-- **System Under Study:** An Arabic assistant explaining worker rights only from the Palestinian Labor Law (Law No. 7 of 2000), citing article numbers.
-- **Grounding Focus:** Strict source-only answers, knowledge-gap handling, and prompt-injection refusal.
-- **Tools:** Dify, Knowledge Retrieval, GPT-5
-
-[Explore the Project](./Independent-Project/) · [Published app](https://udify.app/chat/AdvIjjcb8ioESp45)
+- 💼 LinkedIn: https://www.linkedin.com/in/zainab-maher-2211553b6/
+- 🌐 Portfolio: [Your Portfolio]
+- 📧 Email: zainab.maher.alsersawi@gmail.com
+- 🐙 GitHub: https://github.com/ZainabMaher
 
 ---
 
-## 🔍 Engineering Focus
+# 🧠 My Engineering Philosophy
 
-1. What information should the system rely on when answering a question?
-2. How can I determine whether a knowledge source is relevant and trustworthy?
-3. How does the system select the context needed for a specific request?
-4. Can each important claim in the response be supported by the available evidence?
-5. What should the system do when the source material is missing, incomplete, or conflicting?
-6. How can I evaluate whether grounding changes improve response reliability?
+I don't use AI just to generate solutions. I use it to understand problems, design systems, evaluate results, and improve what I build.
 
----
+My approach is:
 
-## 📌 Key Takeaway
+Understand → Design → Build → Debug → Test → Explain → Improve
 
-**A confident answer is not necessarily a correct answer. Reliable AI systems need relevant evidence and a clear way to handle uncertainty.**
+I believe that working with AI requires more than writing prompts. It requires understanding the problem, making thoughtful design decisions, checking whether the solution works, and knowing when human judgment is necessary.
 
-Grounding helps shift AI development from generating plausible responses to producing answers that can be checked against known information.
+My background in design helps me consider not only how a system works, but also how people experience and interact with it.
 
 ---
 
-## 📈 Capability Progress
+# 🌟 Featured Project: UniMate – رفيقك الجامعي
 
-- [x] Identify the system's knowledge needs.
-- [x] Select and assess relevant knowledge sources.
-- [x] Define how the system retrieves or receives supporting context.
-- [x] Evaluate whether responses are supported by source material.
-- [x] Test questions with missing or insufficient evidence.
-- [x] Identify unsupported claims and grounding failures.
-- [x] Document improvements and reassess answer reliability.
+> A smart university platform that brings courses, tasks, announcements and deadlines from Google Classroom into one Arabic RTL experience, with an AI assistant powered by n8n and Gemini.
+
+**[▶ Live Demo](https://yalla-campus-companion.lovable.app)** · **[Open the full UniMate case study →](UniMate/README.md)**
+
+<p align="center"><img src="UniMate/images/logo-light.png" alt="UniMate" width="420"></p>
+
+<table><tr>
+<td align="center"><img src="UniMate/images/app-tasks.jpg" width="400"><br><sub>Tasks</sub></td>
+<td align="center"><img src="UniMate/images/app-calendar.jpg" width="400"><br><sub>Calendar</sub></td></tr><tr>
+<td align="center"><img src="UniMate/images/assistant-chat.png" width="400"><br><sub>AI Assistant</sub></td>
+<td align="center"><img src="UniMate/images/n8n-workflow.png" width="400"><br><sub>n8n Workflow</sub></td></tr></table>
+
+**Stack:** React · TanStack Start · TypeScript · Tailwind CSS · Supabase · Google Classroom API · n8n · Google Gemini
+
+**All UniMate attachments:** [browse the attachments folder](UniMate/attachments)
+
+---
+
+# 🎯 Portfolio Overview
+
+This repository contains the projects I developed throughout the **AI Automation Course**.
+
+The projects demonstrate my progression from understanding real-world work to designing and building AI-powered systems.
+
+| Unit | Capability | Projects |
+|---|---|---|
+| [U1](01-Process%20%26%20Data%20Thinking) | Process & Data Thinking | [Course Project — AI Client Intake & Request Routing System](01-Process%20%26%20Data%20Thinking/Course-Project)<br>[Independent Project — Library Borrowing & Reservation Tracker](01-Process%20%26%20Data%20Thinking/Independent-Project) |
+| [U2](02-System%20Thinking) | AI-Powered Solution Building | [Course Project — SkillBridge Lite](02-System%20Thinking/Course-Project)<br>[Independent Project — Personal Portfolio Website](02-System%20Thinking/Independent-Project) |
+| [U3](03-Evaluation%20%26%20Diagnostic%20Thinking) | Quality Thinking | [Course Project — TaskBridge](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)<br>[Independent Project — Concept Atlas · أطلس المفاهيم](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project) |
+| [U4](04-Grounding%20Thinking) | Knowledge Grounding | [Course Project — TECHFIX](04-Grounding%20Thinking/Course-Project)<br>[Independent Project — Palestinian Worker Rights Assistant](04-Grounding%20Thinking/Independent-Project) |
+| [U5](05-Agent%20%26%20Decision%20Thinking) | Agent & Decision Thinking | [Course Project — XYZ Real Estate Agent](05-Agent%20%26%20Decision%20Thinking/Course-Project)<br>[Independent Project — Client Requests Agent](05-Agent%20%26%20Decision%20Thinking/Independent-Project) |
+| 🌟 | [UniMate — Featured Project](UniMate) | [Case study](UniMate/README.md) · [Live Demo](https://yalla-campus-companion.lovable.app) |
+
+---
+
+# 🧩 My Projects
+
+## U1 — UNDERSTAND THE WORK
+
+### Capability
+
+**Process & Data Thinking**
+
+I learned how to understand real-world work, decompose processes, identify inputs, design AI-powered decisions, and turn the solution into an automation.
+
+### Projects
+
+#### 01 — AI Client Intake & Request Routing System
+
+**Type:** Guided Project
+
+🔗 [View Project](01-Process%20%26%20Data%20Thinking/Course-Project)
+
+#### 02 — Library Borrowing & Reservation Tracker
+
+A library management automation system for handling book borrowing, reservations, and returns. Members submit requests in natural language through Google Forms, which are interpreted by AI. The system then checks the book’s availability and applies predefined business rules to make the appropriate decision. Records are updated, and email notifications are sent automatically. If an issue arises, the request is escalated to the librarian for review.
+**Type:** Independent Project
+
+🔗 [View Project](01-Process%20%26%20Data%20Thinking/Independent-Project)
+
+---
+
+## U2 — BUILD THE SYSTEM
+
+### Capability
+
+**AI-Powered Solution Building**
+
+I learned how to transform a problem into a system and use AI-powered tools to design and build an AI-powered application.
+
+### Projects
+
+#### 01 — SkillBridge Lite
+
+**Type:** Guided Project
+
+🔗 [View Project](02-System%20Thinking/Course-Project)
+
+#### 02 — Personal Portfolio Website
+**Type:** Independent Project
+
+🔗 [View Project](02-System%20Thinking/Independent-Project)
+
+---
+
+## U3 — PROVE IT WORKS
+
+### Capability
+
+**Quality Thinking**
+
+I learned how to test AI-powered systems, identify failures, evaluate outputs, and improve solution quality.
+
+### Projects
+
+#### 01 — TaskBridge
+
+**Type:** Guided Project
+
+🔗 [View Project](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)
+
+#### 02 — Concept Atlas
+
+Concept Atlas is an interactive visual thinking workspace that allows users to create freeform maps to organize ideas, information, and different types of entities, connecting them through meaningful relationships. Ideas, concepts, books, people, projects, and more can be represented as independent elements on an open canvas, with customizable details and flexible connections—without the hierarchical restrictions of traditional mind maps.
+
+The project aims to transform scattered information into an interconnected network that helps users discover patterns, understand relationships, develop ideas, and organize knowledge in a flexible and creative way.
+
+**Type:** Independent Project
+
+🔗 [View Project](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project)
+
+---
+
+## U4 — GROUND ITS KNOWLEDGE
+
+### Capability
+
+**Knowledge & Context Thinking**
+
+I learned how AI systems can work with external knowledge and how to design solutions that use relevant, controlled information.
+
+### Projects
+
+#### 01 — AI Knowledge Assistant
+
+**Type:** Guided Project
+
+⏳ In progress — project folder will be linked when added to this repository
+
+#### 02 — Client Requests Agent
+
+**Type:** Independent Project
+
+⏳ In progress — folder will be linked when the project is added
+
+---
+
+## U5 — CONTROL ITS AGENCY
+
+### Capability
+
+**Agent & Decision Thinking**
+
+I learned when an Agent is appropriate, how AI can make decisions, and how to keep autonomous behavior controlled.
+
+### Projects
+
+#### 01 — XYZ Real Estate Agent
+
+**Type:** Guided Project
+
+🔗 [View Project](05-Agent%20%26%20Decision%20Thinking/Course-Project)
+
+#### 02 — [Independent Project Name]
+
+**Type:** Independent Project
+
+🔗 [View Project](05-Agent%20%26%20Decision%20Thinking/Independent-Project)
+
+---
+
+## U6 — CONNECT IT TO THE WORLD
+
+### Capability
+
+**Integration Thinking**
+
+I learned how AI-powered systems communicate with external applications, services, APIs, and data sources.
+
+### Projects
+
+#### 01 — [Course Project Name]
+
+**Type:** Guided Project
+
+⏳ In progress — folder will be linked when the project is added
+
+#### 02 — [Independent Project Name]
+
+**Type:** Independent Project
+
+⏳ In progress — folder will be linked when the project is added
+
+---
+
+## U7 — MAKE IT RELIABLE
+
+### Capability
+
+**Reliability Thinking**
+
+I learned how to design AI-powered systems that handle errors, unexpected inputs, failures, and operational risks.
+
+### Projects
+
+#### 01 — [Course Project Name]
+
+**Type:** Guided Project
+
+⏳ In progress — folder will be linked when the project is added
+
+#### 02 — [Independent Project Name]
+
+**Type:** Independent Project
+
+⏳ In progress — folder will be linked when the project is added
+
+---
+
+## U8 — ENGINEER THE RIGHT SOLUTION
+
+### Capability
+
+**Solution Engineering**
+
+I learned how to choose the right solution for a real-world problem by considering the problem, users, constraints, AI capabilities, automation, reliability, and impact.
+
+### Projects
+
+#### 01 — [Course Project Name]
+
+**Type:** Guided Project
+
+⏳ In progress — folder will be linked when the project is added
+
+#### 02 — [Independent Project Name]
+
+**Type:** Independent Project
+
+⏳ In progress — folder will be linked when the project is added
+
+---
+
+# 🛠️ Technical Toolkit
+
+Tools and technologies I worked with throughout the course:
+
+### AI & Automation
+
+- AI Automation
+- LLMs
+- AI Agents
+- Workflow Automation
+- Prompt Engineering
+
+### AI-Powered Application Building
+
+- AI App Builders
+- Lovable
+- Supabase
+
+### Automation & Integration
+
+- Zapier
+- APIs
+- Webhooks
+- External Services
+
+### Other Tools
+
+- GitHub
+- [Add your tools]
+
+---
+
+# 📈 My Learning Journey
+
+My progression throughout the course:
+
+```text
+U1
+Understand the Work
+        ↓
+U2
+Build the System
+        ↓
+U3
+Prove It Works
+        ↓
+U4
+Ground Its Knowledge
+        ↓
+U5
+Control Its Agency
+        ↓
+U6
+Connect It to the World
+        ↓
+U7
+Make It Reliable
+        ↓
+U8
+Engineer the Right Solution
+```
+
+---
+
+# 💡 Key Lessons
+
+Throughout the course, I learned that building with AI is not simply about generating outputs.
+
+It is about:
+
+- Understanding the real problem
+- Designing before building
+- Choosing the right level of automation
+- Knowing where AI should and should not be used
+- Controlling AI behavior
+- Testing assumptions
+- Handling failure
+- Connecting systems
+- Evaluating results
+- Improving continuously
+
+### My Most Important Lesson
+
+> **[Write your own most important lesson from the course.]**
+
+---
+
+# 🚀 Beyond the Course
+
+This repository will continue to grow beyond the course.
+
+Future projects, experiments, and AI-powered solutions will be added here as I continue developing my skills.
+
+### Future Projects
+
+- [Project]
+- [Project]
+- [Project]
+
+---
+
+# 📊 Portfolio Status
+
+| Area | Progress |
+|---|---|
+| Process & Data | ⬜ |
+| System Building | ⬜ |
+| Quality | ⬜ |
+| Knowledge | ⬜ |
+| Agency | ⬜ |
+| Integration | ⬜ |
+| Reliability | ⬜ |
+| Solution Engineering | ⬜ |
+
+---
+
+# 📜 About This Repository
+
+This repository was developed as part of my journey through an **AI Automation Course**.
+
+The projects are presented as documented engineering work, including the problem, solution, tools, design decisions, implementation, testing, evidence, and lessons learned.
+
+---
+
+## 👩‍💻 Author
+
+**Zainab Alsersawi**
+
+AI Automation | AI-Powered Solutions | Human-Centered Innovation
+
+[LinkedIn] · [GitHub] · [Portfolio]
