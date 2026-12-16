@@ -442,3 +442,23 @@ The projects are presented as documented engineering work, including the problem
 AI Automation | AI-Powered Solutions | Human-Centered Innovation
 
 [LinkedIn] · [GitHub] · [Portfolio]
+---
+
+# 🌟 Featured Project: UniMate – رفيقك الجامعي
+
+> A smart university platform that brings courses, tasks, announcements and deadlines from Google Classroom into one Arabic RTL experience, with an AI assistant powered by n8n and Gemini.
+
+**[Open the full UniMate gallery and case study →](UniMate/README.md)**
+
+<p align="center"><img src="UniMate/images/logo-light.png" alt="UniMate" width="420"></p>
+
+<table><tr>
+<td align="center"><img src="UniMate/images/design-home.jpg" width="400"><br><sub>Home</sub></td>
+<td align="center"><img src="UniMate/images/design-courses.jpg" width="400"><br><sub>My Courses</sub></td></tr><tr>
+<td align="center"><img src="UniMate/images/design-assistant.jpg" width="400"><br><sub>AI Assistant</sub></td>
+<td align="center"><img src="UniMate/images/n8n-workflow.png" width="400"><br><sub>n8n Workflow</sub></td></tr></table>
+
+**Stack:** React · TanStack Start · TypeScript · Tailwind CSS · Supabase · Google Classroom API · n8n · Google Gemini
+
+**All UniMate attachments:** [browse the attachments folder](UniMate/attachments)
+
