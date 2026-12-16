@@ -262,27 +262,6 @@ Coming soon
 
 ---
 
-## U8 — ENGINEER THE RIGHT SOLUTION
-
-### Capability
-
-**Solution Engineering**
-
-I learned how to choose the right solution for a real-world problem by considering the problem, users, constraints, AI capabilities, automation, reliability, and impact.
-
-### Projects
-
-#### 01 — Next Project
-
-**Type:** Project
-
-Coming soon
-
-#### 02 — Next Project
-
-
-
-Coming soon
 
 ---
 
