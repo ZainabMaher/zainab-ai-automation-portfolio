@@ -330,7 +330,7 @@ Engineer the Right Solution
 
 # 💡 Key Lessons
 
-Throughout the course, I learned that building with AI is not simply about generating outputs.
+Through building these systems, I learned that building with AI is not simply about generating outputs.
 
 It is about:
 
