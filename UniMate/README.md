@@ -51,10 +51,6 @@ UniMate brings the student's essential information into one interface:
 | 📅 | Provides a calendar for university commitments |
 | 🤖 | Offers an AI assistant that answers from the student's data |
 
-<p align="center">
-  <img src="images/app-tasks.jpg" alt="UniMate tasks page" width="760"><br>
-  <sub>UniMate tasks page</sub>
-</p>
 
 ## Audience and Goals
 
@@ -82,10 +78,6 @@ UniMate brings the student's essential information into one interface:
 
 The visual direction is a simple, organised Arabic RTL interface using the **Cairo** font, a consistent colour identity, and dark-mode support.
 
-<p align="center">
-  <img src="images/palette.jpg" alt="UniMate colour palette" width="760"><br>
-  <sub>UniMate colour palette</sub>
-</p>
 
 | Colour | Base code |
 |---|---|

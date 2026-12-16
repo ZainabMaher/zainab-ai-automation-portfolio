@@ -45,6 +45,28 @@ I believe that working with AI requires more than writing prompts. It requires u
 
 My background in design helps me consider not only how a system works, but also how people experience and interact with it.
 
+---
+
+# 🌟 Featured Project: UniMate – رفيقك الجامعي
+
+> A smart university platform that brings courses, tasks, announcements and deadlines from Google Classroom into one Arabic RTL experience, with an AI assistant powered by n8n and Gemini.
+
+**[▶ Live Demo](https://yalla-campus-companion.lovable.app)** · **[Open the full UniMate case study →](UniMate/README.md)**
+
+<p align="center"><img src="UniMate/images/logo-light.png" alt="UniMate" width="420"></p>
+
+<table><tr>
+<td align="center"><img src="UniMate/images/app-tasks.jpg" width="400"><br><sub>Tasks</sub></td>
+<td align="center"><img src="UniMate/images/app-calendar.jpg" width="400"><br><sub>Calendar</sub></td></tr><tr>
+<td align="center"><img src="UniMate/images/assistant-chat.png" width="400"><br><sub>AI Assistant</sub></td>
+<td align="center"><img src="UniMate/images/n8n-workflow.png" width="400"><br><sub>n8n Workflow</sub></td></tr></table>
+
+**Stack:** React · TanStack Start · TypeScript · Tailwind CSS · Supabase · Google Classroom API · n8n · Google Gemini
+
+**All UniMate attachments:** [browse the attachments folder](UniMate/attachments)
+
+---
+
 # 🎯 Portfolio Overview
 
 This repository contains the projects I developed throughout the **AI Automation Course**.
@@ -437,28 +459,8 @@ The projects are presented as documented engineering work, including the problem
 
 ## 👩‍💻 Author
 
-**[Your Name]**
+**Zainab Alsersawi**
 
 AI Automation | AI-Powered Solutions | Human-Centered Innovation
 
 [LinkedIn] · [GitHub] · [Portfolio]
----
-
-# 🌟 Featured Project: UniMate – رفيقك الجامعي
-
-> A smart university platform that brings courses, tasks, announcements and deadlines from Google Classroom into one Arabic RTL experience, with an AI assistant powered by n8n and Gemini.
-
-**[▶ Live Demo](https://yalla-campus-companion.lovable.app)** · **[Open the full UniMate case study →](UniMate/README.md)**
-
-<p align="center"><img src="UniMate/images/logo-light.png" alt="UniMate" width="420"></p>
-
-<table><tr>
-<td align="center"><img src="UniMate/images/app-tasks.jpg" width="400"><br><sub>Tasks</sub></td>
-<td align="center"><img src="UniMate/images/app-calendar.jpg" width="400"><br><sub>Calendar</sub></td></tr><tr>
-<td align="center"><img src="UniMate/images/assistant-chat.png" width="400"><br><sub>AI Assistant</sub></td>
-<td align="center"><img src="UniMate/images/n8n-workflow.png" width="400"><br><sub>n8n Workflow</sub></td></tr></table>
-
-**Stack:** React · TanStack Start · TypeScript · Tailwind CSS · Supabase · Google Classroom API · n8n · Google Gemini
-
-**All UniMate attachments:** [browse the attachments folder](UniMate/attachments)
-
