@@ -453,9 +453,9 @@ AI Automation | AI-Powered Solutions | Human-Centered Innovation
 <p align="center"><img src="UniMate/images/logo-light.png" alt="UniMate" width="420"></p>
 
 <table><tr>
-<td align="center"><img src="UniMate/images/design-home.jpg" width="400"><br><sub>Home</sub></td>
-<td align="center"><img src="UniMate/images/design-courses.jpg" width="400"><br><sub>My Courses</sub></td></tr><tr>
-<td align="center"><img src="UniMate/images/design-assistant.jpg" width="400"><br><sub>AI Assistant</sub></td>
+<td align="center"><img src="UniMate/images/app-tasks.jpg" width="400"><br><sub>Tasks</sub></td>
+<td align="center"><img src="UniMate/images/app-calendar.jpg" width="400"><br><sub>Calendar</sub></td></tr><tr>
+<td align="center"><img src="UniMate/images/assistant-chat.png" width="400"><br><sub>AI Assistant</sub></td>
 <td align="center"><img src="UniMate/images/n8n-workflow.png" width="400"><br><sub>n8n Workflow</sub></td></tr></table>
 
 **Stack:** React · TanStack Start · TypeScript · Tailwind CSS · Supabase · Google Classroom API · n8n · Google Gemini

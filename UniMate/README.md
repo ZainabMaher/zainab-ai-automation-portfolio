@@ -51,8 +51,8 @@ UniMate brings the student's essential information into one interface:
 | 🤖 | Offers an AI assistant that answers from the student's data |
 
 <p align="center">
-  <img src="images/design-home.jpg" alt="Main dashboard design" width="760"><br>
-  <sub>Main dashboard design</sub>
+  <img src="images/app-tasks.jpg" alt="UniMate tasks page" width="760"><br>
+  <sub>UniMate tasks page</sub>
 </p>
 
 ## Audience and Goals
@@ -94,18 +94,6 @@ The visual direction is a simple, organised Arabic RTL interface using the **Cai
 | Navy | `#0F172A` |
 | Slate | `#64748B` |
 
-### Interface designs
-
-<table>
-  <tr>
-    <td align="center"><img src="images/design-home.jpg" alt="Home" width="420"><br><sub>Home</sub></td>
-    <td align="center"><img src="images/design-courses.jpg" alt="My Courses" width="420"><br><sub>My Courses</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="images/design-course-details.jpg" alt="Course Details" width="420"><br><sub>Course Details</sub></td>
-    <td align="center"><img src="images/design-assistant.jpg" alt="AI Assistant" width="420"><br><sub>AI Assistant</sub></td>
-  </tr>
-</table>
 
 ### App screenshots
 
