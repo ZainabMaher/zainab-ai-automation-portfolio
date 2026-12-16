@@ -73,65 +73,49 @@ This repository contains the projects I developed throughout the **AI Automation
 
 The projects demonstrate my progression from understanding real-world work to designing and building AI-powered systems.
 
-| Unit | Capability | Projects | Status |
-|---|---|---|---|
-| U1 | Process & Data Thinking | 2 Projects | ⬜ |
-| U2 | AI-Powered Solution Building | 2 Projects | ⬜ |
-| U3 | Quality Thinking | 2 Projects | ⬜ |
-| U4 | Knowledge Grounding | 2 Projects | ⬜ |
-| U5 | Agent & Decision Thinking | 2 Projects | ⬜ |
-| U6 | Integration Thinking | 2 Projects | ⬜ |
-| U7 | Reliability Thinking | 2 Projects | ⬜ |
-| U8 | Solution Engineering | 2 Projects | ⬜ |
+| Unit | Capability | Projects |
+|---|---|---|
+| [U1](01-Process%20%26%20Data%20Thinking) | Process & Data Thinking | [Course Project — AI Client Intake & Request Routing System](01-Process%20%26%20Data%20Thinking/Course-Project)<br>[Independent Project — Library Borrowing & Reservation Tracker](01-Process%20%26%20Data%20Thinking/Independent-Project) |
+| [U2](02-System%20Thinking) | AI-Powered Solution Building | [Course Project — SkillBridge Lite](02-System%20Thinking/Course-Project)<br>[Independent Project — Personal Portfolio Website](02-System%20Thinking/Independent-Project) |
+| [U3](03-Evaluation%20%26%20Diagnostic%20Thinking) | Quality Thinking | [Course Project — TaskBridge](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)<br>[Independent Project — Concept Atlas · أطلس المفاهيم](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project) |
+| [U4](04-Grounding%20Thinking) | Knowledge Grounding | In progress |
+| [U5](05-Agent%20%26%20Decision%20Thinking) | Agent & Decision Thinking | [Course Project — XYZ Real Estate Agent](05-Agent%20%26%20Decision%20Thinking/Course-Project)<br>[Independent Project — Client Requests Agent](05-Agent%20%26%20Decision%20Thinking/Independent-Project) |
+| 🌟 | [UniMate — Featured Project](UniMate) | [Case study](UniMate/README.md) · [Live Demo](https://yalla-campus-companion.lovable.app) |
 
 ---
 
 # ⭐ Featured Projects
 
-> My strongest projects will be highlighted here after completing the course.
+> Every unit and project below is linked — click any project to open its full case study.
 
-### ⭐ Project 01 — [Project Name]
+## [U1 — Process & Data Thinking](01-Process%20%26%20Data%20Thinking)
 
-**What it solves:**  
-[Short description]
+- 🔗 [Course Project — AI Client Intake & Request Routing System](01-Process%20%26%20Data%20Thinking/Course-Project)
+- 🔗 [Independent Project — Library Borrowing & Reservation Tracker](01-Process%20%26%20Data%20Thinking/Independent-Project)
 
-**Tools:**  
-[Tools]
+## [U2 — AI-Powered Solution Building](02-System%20Thinking)
 
-**My role:**  
-[What I designed/built]
+- 🔗 [Course Project — SkillBridge Lite](02-System%20Thinking/Course-Project)
+- 🔗 [Independent Project — Personal Portfolio Website](02-System%20Thinking/Independent-Project)
 
-🔗 [View Project](./path-to-project)
+## [U3 — Quality Thinking](03-Evaluation%20%26%20Diagnostic%20Thinking)
 
----
+- 🔗 [Course Project — TaskBridge](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)
+- 🔗 [Independent Project — Concept Atlas · أطلس المفاهيم](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project)
 
-### ⭐ Project 02 — [Project Name]
+## [U4 — Knowledge Grounding](04-Grounding%20Thinking)
 
-**What it solves:**  
-[Short description]
+- In progress
 
-**Tools:**  
-[Tools]
+## [U5 — Agent & Decision Thinking](05-Agent%20%26%20Decision%20Thinking)
 
-**My role:**  
-[What I designed/built]
+- 🔗 [Course Project — XYZ Real Estate Agent](05-Agent%20%26%20Decision%20Thinking/Course-Project)
+- 🔗 [Independent Project — Client Requests Agent](05-Agent%20%26%20Decision%20Thinking/Independent-Project)
 
-🔗 [View Project](./path-to-project)
+## 🌟 [UniMate — Featured Project](UniMate)
 
----
-
-### ⭐ Project 03 — [Project Name]
-
-**What it solves:**  
-[Short description]
-
-**Tools:**  
-[Tools]
-
-**My role:**  
-[What I designed/built]
-
-🔗 [View Project](./path-to-project)
+- 🔗 [Full case study](UniMate/README.md)
+- ▶ [Live Demo](https://yalla-campus-companion.lovable.app)
 
 ---
 
