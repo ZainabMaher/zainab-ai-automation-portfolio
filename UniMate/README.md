@@ -1,740 +1,294 @@
-<div dir="rtl">
-
-# ✨ معرض UniMate
-
-<p align="center"><img src="images/logo-light.png" alt="UniMate" width="420"></p>
-
-## 🎨 تصميم الواجهات
-<table><tr>
-<td align="center"><img src="images/design-home.jpg" width="400"><br><sub>الرئيسية</sub></td>
-<td align="center"><img src="images/design-courses.jpg" width="400"><br><sub>مساقاتي</sub></td></tr><tr>
-<td align="center"><img src="images/design-course-details.jpg" width="400"><br><sub>تفاصيل المساق</sub></td>
-<td align="center"><img src="images/design-assistant.jpg" width="400"><br><sub>المساعد الذكي</sub></td></tr></table>
-
-## 📱 لقطات التطبيق
-<table><tr>
-<td align="center"><img src="images/app-tasks.jpg" width="400"><br><sub>المهام</sub></td>
-<td align="center"><img src="images/app-calendar.jpg" width="400"><br><sub>التقويم</sub></td></tr><tr>
-<td align="center"><img src="images/app-settings.jpg" width="400"><br><sub>الإعدادات</sub></td>
-<td align="center"><img src="images/assistant-chat.png" width="400"><br><sub>محادثة المساعد</sub></td></tr></table>
-
-## ⚙️ الأتمتة والبيانات
-<table><tr>
-<td align="center"><img src="images/n8n-workflow.png" width="400"><br><sub>n8n Workflow</sub></td>
-<td align="center"><img src="images/n8n-generate-answer.png" width="400"><br><sub>Generate Answer</sub></td></tr><tr>
-<td align="center"><img src="images/supabase-tables.png" width="400"><br><sub>Supabase Tables</sub></td>
-<td align="center"><img src="images/supabase-rls.png" width="400"><br><sub>Supabase RLS</sub></td></tr><tr>
-<td align="center"><img src="images/classroom-connected.png" width="400"><br><sub>Google Classroom</sub></td>
-<td align="center"><img src="images/hoppscotch-request.png" width="400"><br><sub>Hoppscotch</sub></td></tr></table>
-
-## 🖼️ كل المرفقات
-
-<p align="center"><img src="attachments/assistant-task-question.png" width="760"><br><sub>assistant-task-question</sub></p>
-
-<p align="center"><img src="attachments/assistant-workflow-reply.png" width="760"><br><sub>assistant-workflow-reply</sub></p>
-
-<p align="center"><img src="attachments/calendar.png" width="760"><br><sub>calendar</sub></p>
-
-<p align="center"><img src="attachments/generate-answer-prompt.png" width="760"><br><sub>generate-answer-prompt</sub></p>
-
-<p align="center"><img src="attachments/google-classroom-link.png" width="760"><br><sub>google-classroom-link</sub></p>
-
-<p align="center"><img src="attachments/hoppscotch.png" width="760"><br><sub>hoppscotch</sub></p>
-
-<p align="center"><img src="attachments/last-sync.png" width="760"><br><sub>last-sync</sub></p>
-
-<p align="center"><img src="attachments/n8n-workflow-attachment.png" width="760"><br><sub>n8n-workflow-attachment</sub></p>
-
-<p align="center"><img src="attachments/settings.png" width="760"><br><sub>settings</sub></p>
-
-<p align="center"><img src="attachments/supabase-rls-attachment.png" width="760"><br><sub>supabase-rls-attachment</sub></p>
-
-<p align="center"><img src="attachments/supabase-tables-attachment.png" width="760"><br><sub>supabase-tables-attachment</sub></p>
-
-<p align="center"><img src="attachments/task-1.png" width="760"><br><sub>task-1</sub></p>
-
-<p align="center"><img src="attachments/tasks.png" width="760"><br><sub>tasks</sub></p>
-
-</div>
-
----
-
-<div dir="rtl">
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
-    <img src="images/logo-light.png" alt="UniMate – رفيقك الجامعي" width="440">
-  </picture>
+  <img src="images/logo-light.png" alt="UniMate" width="440">
 </p>
 
-<h1 align="center">UniMate – رفيقك الجامعي</h1>
+<h1 align="center">UniMate</h1>
 
 <p align="center">
-  <b>منصة ذكية لتنظيم الحياة الجامعية ومتابعة المهام باستخدام الذكاء الاصطناعي</b>
+  <b>A smart platform for organising university life and tracking tasks with AI</b>
 </p>
 
 <p align="center">
-  إعداد: <b>زينب السرساوي</b> &nbsp;·&nbsp; التاريخ: <b>4 نوفمبر 2026</b>
+  By <b>Zainab Alsersawi</b> · 4 November 2026
 </p>
 
 ---
 
-## 📑 المحتويات
-
-1. [نظرة عامة](#overview)
-2. [المشكلة](#problem)
-3. [الحل المقترح](#solution)
-4. [الجمهور المستهدف وأهداف المشروع](#audience)
-5. [تصميم وتجربة المستخدم](#design)
-6. [البنية التقنية للمشروع](#stack)
-7. [التكامل مع Google Classroom](#classroom)
-8. [قاعدة البيانات وإدارة المعلومات](#database)
-9. [المساعد الذكي](#assistant)
-10. [كيف يعمل المساعد الذكي؟ (n8n + Gemini)](#workflow)
-11. [هندسة الأوامر Prompt Engineering](#prompt)
-12. [حزمة مخرجات الذكاء الاصطناعي](#outputs)
-13. [الاختبار والتحقق من عمل النظام](#testing)
-14. [الذكاء الاصطناعي المسؤول والخصوصية](#responsible)
-15. [التحديات والحلول](#challenges)
-16. [الخلاصة والتطوير المستقبلي](#conclusion)
-17. [خطة العرض التقديمي في 5 دقائق](#pitch)
-
----
-
-<a id="overview"></a>
-
-## 🎯 نظرة عامة
+## Overview
 
 | | |
 |---|---|
-| **اسم المشروع** | UniMate – رفيقك الجامعي |
-| **الفكرة** | تطبيق جامعي يجمع المساقات والمهام والإعلانات والمواعيد في مكان واحد، مع مساعد ذكي يجيب من بيانات الطالب |
-| **مصدر البيانات** | Google Classroom |
-| **التقنيات** | React · TanStack Start · TypeScript · Tailwind CSS · Supabase · Google Classroom API · n8n · Google Gemini |
-| **اللغة والاتجاه** | عربي بالكامل، يدعم الكتابة من اليمين إلى اليسار (RTL) |
-| **العرض التقديمي** | [فتح العرض](https://claude.ai/artifact/3yaLdq6sQux9LQiqhLX5Uf) |
+| **Project** | UniMate |
+| **Idea** | A university app that brings courses, tasks, announcements and deadlines into one place, with an AI assistant that answers from the student's own data |
+| **Data source** | Google Classroom |
+| **Stack** | React · TanStack Start · TypeScript · Tailwind CSS · Supabase · Google Classroom API · n8n · Google Gemini |
+| **Language** | Fully Arabic interface with right-to-left (RTL) support |
 
-UniMate تطبيق جامعي ذكي يهدف إلى مساعدة الطلاب على تنظيم مهامهم ومتابعة مساقاتهم وإعلاناتهم ومواعيدهم من مكان واحد، مع توفير مساعد ذكي يستطيع الإجابة عن أسئلتهم بالاعتماد على بياناتهم الجامعية.
+UniMate helps students organise their tasks and follow their courses, announcements and deadlines from one place, with an AI assistant that answers their questions based on their university data.
 
----
+## The Problem
 
-<a id="problem"></a>
+Students struggle to keep up with their university life because:
 
-## ❓ المشكلة
+- Information is scattered across courses and platforms.
+- Assignments and submission deadlines are hard to track.
+- Tasks get forgotten or submitted late.
+- Finding what is required means checking several pages.
+- There is no quick way to ask about tasks, announcements and deadlines.
 
-**ما المشكلة التي نحاول حلها؟**
+> The information often exists, but reaching it and following it takes time and effort.
 
-يواجه كثير من الطلاب صعوبة في متابعة تفاصيل حياتهم الجامعية بسبب:
+## The Solution
 
-- 🔗 تشتت المعلومات بين المساقات والمنصات المختلفة.
-- ⏰ صعوبة متابعة الواجبات ومواعيد التسليم.
-- ⚠️ نسيان بعض المهام أو التأخر في إنجازها.
-- 🔍 الحاجة إلى مراجعة عدة صفحات لمعرفة المطلوب.
-- 💬 صعوبة الحصول على إجابة سريعة حول المهام والإعلانات والمواعيد.
+UniMate brings the student's essential information into one interface:
 
-> قد يؤدي تشتت المعلومات إلى نسيان بعض المهام أو التأخر في تسليمها.
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-بدأت فكرة المشروع من مشكلة واقعية، وهي أن الطالب يتعامل يوميًا مع عدد كبير من المعلومات والمهام الجامعية. أحيانًا تكون المعلومات موجودة، لكن الوصول إليها ومتابعتها يحتاج إلى وقت وجهد. وقد يؤدي تشتت المعلومات إلى نسيان بعض المهام أو التأخر في تسليمها. لذلك فكرت في بناء منصة تجمع هذه المعلومات وتسهّل التعامل معها.
-
-</details>
-
----
-
-<a id="solution"></a>
-
-## 💡 الحل المقترح
-
-**ما هو UniMate؟**
-
-UniMate هو تطبيق جامعي يجمع المعلومات الأساسية التي يحتاجها الطالب في واجهة واحدة، من خلال:
-
-| | الميزة |
+| | Feature |
 |:-:|---|
-| 🔗 | ربط التطبيق بمنصة Google Classroom |
-| 📚 | عرض المساقات والمهام والإعلانات |
-| ✅ | تنظيم المهام ومتابعة حالتها ومواعيدها |
-| 📅 | توفير تقويم لمتابعة الالتزامات الجامعية |
-| 🤖 | تقديم مساعد ذكي للإجابة عن أسئلة الطالب بناءً على بياناته |
+| 🔗 | Connects to Google Classroom |
+| 📚 | Shows courses, tasks and announcements |
+| ✅ | Organises tasks with their status and deadlines |
+| 📅 | Provides a calendar for university commitments |
+| 🤖 | Offers an AI assistant that answers from the student's data |
 
 <p align="center">
-  <img src="images/design-home.jpg" alt="لوحة التحكم الرئيسية" width="760"><br>
-  <sub>تصميم لوحة التحكم الرئيسية</sub>
+  <img src="images/design-home.jpg" alt="Main dashboard design" width="760"><br>
+  <sub>Main dashboard design</sub>
 </p>
 
-<details>
-<summary>🎤 نص الإلقاء</summary>
+## Audience and Goals
 
-الحل الذي قدمته هو UniMate، بدلًا من أن ينتقل الطالب بين صفحات متعددة، يستطيع متابعة أهم تفاصيله الجامعية من لوحة تحكم واحدة. كما يمكنه استخدام المساعد الذكي ليسأل عن مهامه أو إعلاناته أو مواعيده، ويحصل على إجابة مرتبطة بالبيانات المتاحة داخل التطبيق.
+**Audience:** university and college students who use Google Classroom and need a clearer way to follow their tasks and deadlines.
 
-</details>
+**Goals:**
 
----
+1. Bring university information into one place.
+2. Reduce the time spent following tasks and announcements.
+3. Help students see their priorities and commitments.
+4. Make information easy to reach through the AI assistant.
+5. Provide an Arabic, RTL user experience.
 
-<a id="audience"></a>
+## Design and User Experience
 
-## 👥 الجمهور المستهدف وأهداف المشروع
-
-### الجمهور المستهدف
-
-- طلاب الجامعات والكليات.
-- الطلاب الذين يستخدمون Google Classroom.
-- الطلاب الذين يحتاجون إلى وسيلة أوضح لمتابعة مهامهم ومواعيدهم.
-
-### أهداف المشروع
-
-1. جمع المعلومات الجامعية في مكان واحد.
-2. تقليل الوقت اللازم لمتابعة المهام والإعلانات.
-3. مساعدة الطالب على معرفة أولوياته والتزاماته.
-4. تسهيل الوصول إلى المعلومات من خلال المساعد الذكي.
-5. تقديم تجربة استخدام عربية تدعم اتجاه الكتابة من اليمين إلى اليسار.
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-الفئة المستهدفة هي طلاب الجامعات الذين يعتمدون على المنصات التعليمية في متابعة مساقاتهم. وركزت في المشروع على أن تكون التجربة بسيطة وواضحة، وأن تدعم اللغة العربية، لأن سهولة الوصول إلى المعلومات لا تقل أهمية عن وجود المعلومات نفسها.
-
-</details>
-
----
-
-<a id="design"></a>
-
-## 🎨 تصميم وتجربة المستخدم
-
-### واجهات UniMate الرئيسية
-
-| الصفحة | الوصف |
+| Page | Description |
 |---|---|
-| **Home** | لوحة التحكم الرئيسية |
-| **My Courses** | عرض المساقات الجامعية |
-| **Course Details** | تفاصيل كل مساق |
-| **Tasks** | إدارة المهام ومتابعة حالتها |
-| **Calendar** | عرض المواعيد والالتزامات |
-| **Assistant** | المساعد الذكي |
-| **Settings** | إعدادات الحساب والربط والمزامنة |
+| **Home** | Main dashboard |
+| **My Courses** | University courses |
+| **Course Details** | Details for each course |
+| **Tasks** | Task management and status |
+| **Calendar** | Deadlines and commitments |
+| **Assistant** | The AI assistant |
+| **Settings** | Account, connection and sync settings |
 
-### التوجه البصري
-
-- تصميم عربي يدعم RTL.
-- استخدام خط **Cairo**.
-- واجهة بسيطة ومنظمة.
-- ألوان وهوية بصرية متناسقة.
-- دعم الوضع الداكن.
+The visual direction is a simple, organised Arabic RTL interface using the **Cairo** font, a consistent colour identity, and dark-mode support.
 
 <p align="center">
-  <img src="images/palette.jpg" alt="لوحة الألوان" width="760"><br>
-  <sub>لوحة ألوان UniMate ودرجاتها</sub>
+  <img src="images/palette.jpg" alt="UniMate colour palette" width="760"><br>
+  <sub>UniMate colour palette</sub>
 </p>
 
-| اللون | الكود الأساسي |
+| Colour | Base code |
 |---|---|
-| النيلي (Indigo) | `#4F46E5` |
-| النعناعي (Mint) | `#A7F3D0` |
-| الخلفيات الفاتحة (Off-White) | `#F8FAFC` |
-| الكحلي (Navy) | `#0F172A` |
-| الرمادي (Slate) | `#64748B` |
+| Indigo | `#4F46E5` |
+| Mint | `#A7F3D0` |
+| Off-White | `#F8FAFC` |
+| Navy | `#0F172A` |
+| Slate | `#64748B` |
 
-### تصميم الواجهات
+### Interface designs
 
 <table>
   <tr>
-    <td align="center"><img src="images/design-home.jpg" alt="الرئيسية" width="420"><br><sub>Home — الرئيسية</sub></td>
-    <td align="center"><img src="images/design-courses.jpg" alt="مساقاتي" width="420"><br><sub>My Courses — مساقاتي</sub></td>
+    <td align="center"><img src="images/design-home.jpg" alt="Home" width="420"><br><sub>Home</sub></td>
+    <td align="center"><img src="images/design-courses.jpg" alt="My Courses" width="420"><br><sub>My Courses</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="images/design-course-details.jpg" alt="تفاصيل المساق" width="420"><br><sub>Course Details — تفاصيل المساق</sub></td>
-    <td align="center"><img src="images/design-assistant.jpg" alt="المساعد الذكي" width="420"><br><sub>Assistant — المساعد الذكي</sub></td>
+    <td align="center"><img src="images/design-course-details.jpg" alt="Course Details" width="420"><br><sub>Course Details</sub></td>
+    <td align="center"><img src="images/design-assistant.jpg" alt="AI Assistant" width="420"><br><sub>AI Assistant</sub></td>
   </tr>
 </table>
 
-### لقطات من التطبيق
+### App screenshots
 
 <p align="center">
-  <img src="images/app-tasks.jpg" alt="صفحة المهام والمواعيد" width="860"><br>
-  <sub>صفحة المهام والمواعيد: المهام المستوردة من Google Classroom مع حالتها</sub>
+  <img src="images/app-tasks.jpg" alt="Tasks page" width="860"><br>
+  <sub>Tasks and deadlines imported from Google Classroom, with their status</sub>
 </p>
 
 <p align="center">
-  <img src="images/app-calendar.jpg" alt="التقويم الأكاديمي" width="860"><br>
-  <sub>التقويم الأكاديمي: عرض الشهر مع أنواع المواعيد (تسليم واجب، امتحان، مهمة شخصية، حدث أكاديمي)</sub>
+  <img src="attachments/tasks.png" alt="Tasks attachment" width="860"><br>
+  <sub>Tasks view</sub>
 </p>
 
 <p align="center">
-  <img src="images/app-settings.jpg" alt="الإعدادات والربط" width="860"><br>
-  <sub>الإعدادات والربط: الملف الشخصي، المنطقة الزمنية، المنصات التعليمية، وتفضيلات التنبيهات</sub>
-</p>
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-اهتممت في تصميم UniMate بأن تكون الواجهات واضحة وسهلة الاستخدام، وأن يكون التنقل بين الصفحات منطقيًا. اخترت تصميمًا عربيًا يدعم اتجاه الكتابة من اليمين إلى اليسار، واستخدمت خط Cairo، مع التركيز على تقليل الازدحام البصري وإبراز المعلومات المهمة مثل المهام والمواعيد.
-
-</details>
-
----
-
-<a id="stack"></a>
-
-## 🧱 البنية التقنية للمشروع
-
-| الجزء | التقنية |
-|---|---|
-| واجهة التطبيق | React |
-| إطار العمل | TanStack Start |
-| لغة البرمجة | TypeScript |
-| تنسيق الواجهات | Tailwind CSS |
-| قاعدة البيانات والمصادقة | Supabase |
-| مصدر البيانات التعليمية | Google Classroom API |
-| الأتمتة والربط | n8n |
-| نموذج الذكاء الاصطناعي | Google Gemini |
-
-### مسار البيانات
-
-<div dir="ltr">
-
-```mermaid
-flowchart LR
-    GC["Google Classroom API"] -->|"مزامنة"| SB[("Supabase")]
-    SB --> APP["UniMate<br/>React + TanStack Start"]
-    APP -->|"سؤال الطالب + السياق"| N8N["n8n Webhook"]
-    N8N <--> GM["Google Gemini"]
-    N8N -->|"JSON"| APP
-```
-
-</div>
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-من الناحية التقنية، بنيت التطبيق باستخدام React وTanStack Start وTypeScript، واستخدمت Supabase لإدارة قاعدة البيانات والمصادقة. أما البيانات التعليمية فتأتي من Google Classroom من خلال واجهة API، واستخدمت n8n لبناء سير عمل المساعد الذكي، مع الاعتماد على نموذج Gemini لتوليد الإجابات.
-
-</details>
-
----
-
-<a id="classroom"></a>
-
-## 🔗 التكامل مع Google Classroom
-
-**كيف يحصل UniMate على البيانات؟**
-
-1. يسجل الطالب الدخول إلى التطبيق.
-2. يربط حسابه في Google Classroom.
-3. يطلب التطبيق الصلاحيات اللازمة للوصول إلى البيانات التعليمية المحددة.
-4. يجلب بيانات المساقات والمهام والإعلانات.
-5. يحفظ البيانات في Supabase.
-6. يستطيع الطالب تحديث بياناته من خلال المزامنة.
-
-**البيانات التي تتم مزامنتها:** `المساقات` · `الواجبات والمهام` · `حالات تسليم المهام المتاحة` · `إعلانات المساقات`
-
-<p align="center">
-  <img src="images/classroom-connected.png" alt="Google Classroom متصل" width="760"><br>
-  <sub>صفحة الإعدادات: Google Classroom متصل، مع زري «مزامنة الآن» و«إعادة الربط»</sub>
+  <img src="images/app-calendar.jpg" alt="Academic calendar" width="860"><br>
+  <sub>Academic calendar</sub>
 </p>
 
 <p align="center">
-  <img src="images/sync-status.png" alt="حالة الربط والمزامنة" width="420"><br>
-  <sub>بطاقة حالة الربط والمزامنة: آخر مزامنة ناجحة</sub>
+  <img src="attachments/calendar.png" alt="Calendar attachment" width="860"><br>
+  <sub>Calendar view</sub>
 </p>
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-أحد الأجزاء الأساسية في المشروع هو التكامل مع Google Classroom. بعد ربط الحساب، يستطيع التطبيق جلب بيانات المساقات والمهام والإعلانات وحفظها في قاعدة البيانات. كما أضفت وظيفة للمزامنة حتى يتمكن الطالب من تحديث البيانات بدلًا من الاعتماد على إدخالها يدويًا.
-
-</details>
-
----
-
-<a id="database"></a>
-
-## 🗄️ قاعدة البيانات وإدارة المعلومات
-
-### دور Supabase
-
-استخدمت Supabase لتخزين وإدارة بيانات التطبيق، ومن الجداول الأساسية:
-
-| الجدول | المحتوى |
-|---|---|
-| `profiles` | بيانات الملف الشخصي |
-| `courses` | المساقات |
-| `tasks` | المهام والواجبات |
-| `announcements` | الإعلانات |
-| `platform_connections` | حالة ربط المنصات |
-| `oauth_tokens` | بيانات رموز المصادقة المشفرة |
-| `sync_logs` | سجلات عمليات المزامنة |
 
 <p align="center">
-  <img src="images/supabase-tables.png" alt="Table Editor في Supabase" width="760"><br>
-  <sub>Table Editor في Supabase: جداول المشروع</sub>
+  <img src="images/app-settings.jpg" alt="Settings and connection" width="860"><br>
+  <sub>Settings, connection and sync</sub>
 </p>
-
-### 🔒 الخصوصية
-
-- ربط السجلات بالمستخدم صاحب البيانات.
-- استخدام سياسات Row Level Security.
-- منع المستخدم من الوصول إلى بيانات مستخدم آخر.
-- عدم إتاحة رموز OAuth للمستخدمين العاديين.
 
 <p align="center">
-  <img src="images/supabase-rls.png" alt="سياسات RLS" width="860"><br>
-  <sub>سياسات RLS في Supabase: كل مستخدم يتعامل مع بياناته فقط (SELECT · INSERT · UPDATE · DELETE)</sub>
+  <img src="attachments/settings.png" alt="Settings attachment" width="860"><br>
+  <sub>Settings view</sub>
 </p>
 
-<details>
-<summary>🎤 نص الإلقاء</summary>
+## Technical Architecture
 
-استخدمت Supabase لتنظيم البيانات وتخزينها، بحيث تكون بيانات كل طالب مرتبطة بحسابه. واهتممت بعزل بيانات المستخدمين من خلال سياسات الحماية داخل قاعدة البيانات، كما يتم التعامل مع رموز الربط مع Google من جهة الخادم بدلًا من إظهارها في الواجهة.
+- **Frontend:** React with TanStack Start and TypeScript, styled with Tailwind CSS.
+- **Database and auth:** Supabase.
+- **Course data:** Google Classroom API.
+- **AI workflow:** n8n orchestrates the assistant; Google Gemini generates answers.
 
-</details>
+Data flows from Google Classroom into Supabase, the app reads it for the interface, and the assistant workflow reads the same stored data to answer questions.
 
----
+## Google Classroom Integration
 
-<a id="assistant"></a>
-
-## 🤖 المساعد الذكي
-
-**UniMate AI Assistant**
-
-المساعد الذكي هو أحد المكونات الرئيسية في المشروع، ويهدف إلى تسهيل الوصول إلى المعلومات الجامعية من خلال المحادثة.
-
-يمكن أن يساعد الطالب في أسئلة مثل:
-
-- 💬 ما المهام المطلوبة مني؟
-- 💬 ما المهام المستحقة اليوم؟
-- 💬 ما المهام المتأخرة؟
-- 💬 ما الإعلانات الجديدة؟
-- 💬 ما المهام المرتبطة بمساق معين؟
+UniMate connects to the student's Google Classroom account and syncs courses, tasks and announcements, so the student no longer checks each course page separately.
 
 <p align="center">
-  <img src="images/assistant-chat.png" alt="محادثة مع المساعد الذكي" width="760"><br>
-  <sub>لقطة من داخل التطبيق: سؤال «بكرا شو علي مهام؟» ورد المساعد من بيانات الطالب</sub>
+  <img src="images/classroom-connected.png" alt="Google Classroom connected" width="760"><br>
+  <sub>Google Classroom connected</sub>
 </p>
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-بدلًا من أن يبحث الطالب يدويًا بين المهام والإعلانات، يستطيع طرح سؤاله باللغة الطبيعية. صممت فكرة المساعد ليكون مرتبطًا ببيانات الطالب، وليس مجرد روبوت محادثة يقدم إجابات عامة. لذلك تعتمد جودة الإجابة على البيانات التي يتم توفيرها له من التطبيق.
-
-</details>
-
----
-
-<a id="workflow"></a>
-
-## ⚙️ كيف يعمل المساعد الذكي؟
-
-### سير العمل باستخدام n8n وGemini
-
-1. يستقبل Webhook الرسالة والبيانات المطلوبة.
-2. يتم التحقق من صحة المدخلات.
-3. يتم تجهيز السياق الذي يحتاجه المساعد.
-4. يتم إرسال السؤال والسياق إلى Gemini.
-5. يولّد النموذج الإجابة.
-6. يتم تنسيق النتيجة وإرجاعها بصيغة JSON.
-
-<div dir="ltr">
-
-```mermaid
-flowchart LR
-    A["Webhook"] --> B["Prepare Request"] --> C{"Validate Request"}
-    C -->|true| D["Build Context"] --> E["Generate Answer"]
-    C -->|false| X["Respond Invalid Request"]
-    M["Google Gemini Chat Model"] -.-> E
-    E -->|Success| F["Format Response"] -->|Success| G["Respond Success"]
-    E -->|Error| Z["Respond AI Error"]
-    F -->|Error| Z
-```
-
-</div>
-
-| # | العقدة | الدور |
-|:-:|---|---|
-| 1 | Webhook | استقبال الرسالة والبيانات |
-| 2 | Prepare Request | تجهيز الطلب |
-| 3 | Validate Request | التحقق من المدخلات (والطلب غير الصالح يُرفض برد خاص) |
-| 4 | Build Context | تجهيز السياق |
-| 5 | Generate Answer | Gemini يولّد الإجابة |
-| 6 | Format Response | تنسيق النتيجة |
-| 7 | Respond | إرجاع الرد بصيغة JSON (مع رد خاص عند خطأ الذكاء الاصطناعي) |
 
 <p align="center">
-  <img src="images/n8n-workflow.png" alt="سير العمل في n8n" width="900"><br>
-  <sub>سير العمل الفعلي في n8n: مسار النجاح، ومسار رفض الطلب غير الصالح، ومسار خطأ الذكاء الاصطناعي</sub>
+  <img src="attachments/google-classroom-link.png" alt="Linking Google Classroom" width="760"><br>
+  <sub>Linking the Google Classroom account</sub>
 </p>
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-استخدمت n8n لتنظيم خطوات عمل المساعد. يبدأ سير العمل باستقبال الطلب، ثم التحقق من البيانات وتجهيز السياق، وبعدها يتم إرسال السؤال إلى Gemini لتوليد الإجابة. في النهاية يتم تنسيق الرد وإرجاعه إلى الجهة التي طلبته. هذه الطريقة تفصل منطق الذكاء الاصطناعي عن واجهة التطبيق وتجعل سير العمل أوضح وأسهل في الاختبار والتطوير.
-
-</details>
-
----
-
-<a id="prompt"></a>
-
-## 🧠 هندسة الأوامر Prompt Engineering
-
-**كيف وجّهت المساعد للحصول على إجابات مناسبة؟**
-
-تم تصميم التعليمات الموجهة إلى Gemini بحيث:
-
-- ✅ يجيب باللغة العربية.
-- ✅ يعتمد على البيانات المتاحة بدل اختراع معلومات.
-- ✅ لا يخترع مواعيد أو مهام غير موجودة.
-- ✅ يوضح عندما تكون المعلومات غير متوفرة.
-- ✅ يراعي الوقت والمنطقة الزمنية عند تفسير المواعيد.
-- ✅ يتعامل بحذر مع النصوص الموجودة داخل بيانات المهام والإعلانات، ولا يعتبرها تعليمات تتحكم بسلوكه.
-- ✅ لا يدّعي تنفيذ إجراءات لم ينفذها فعليًا.
 
 <p align="center">
-  <img src="images/n8n-generate-answer.png" alt="عقدة Generate Answer" width="900"><br>
-  <sub>عقدة Generate Answer في n8n: المدخلات (السؤال والسياق)، ونص التعليمات، والمخرجات</sub>
+  <img src="images/sync-status.png" alt="Connection and sync status" width="420"><br>
+  <sub>Connection and sync status</sub>
 </p>
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-لم يكن الهدف مجرد ربط التطبيق بنموذج ذكاء اصطناعي، بل كان من المهم تحديد طريقة عمله. لذلك صممت تعليمات واضحة تحدد مصدر المعلومات وطريقة الإجابة. مثلًا، إذا لم تكن هناك مهام مسجلة، يجب أن يوضح ذلك بدلًا من اختراع مهام. وهذا يساعد على جعل الإجابات أكثر ارتباطًا ببيانات الطالب وأكثر موثوقية.
-
-</details>
-
----
-
-<a id="outputs"></a>
-
-## 📦 حزمة مخرجات الذكاء الاصطناعي
-
-**ما الذي يقدمه الجزء الذكي في المشروع؟**
-
-1. مساعد محادثة باللغة العربية.
-2. إجابات مرتبطة بسياق الطالب الجامعي.
-3. تلخيص المعلومات المتاحة عن المهام والإعلانات عند السؤال عنها.
-4. توضيح المعلومات غير المتوفرة بدل تقديم إجابات غير مؤكدة.
-5. إمكانية تطوير أسئلة مقترحة حسب حالة الطالب وبياناته.
-
-### مثال اختبار للمساعد
-
-| | |
-|---|---|
-| **المدخل** | سؤال عن المهام الموجودة في جدول الطالب («هل عندي مهام؟») مع سياق لا يحتوي على مهام |
-| **المخرج الذي ظهر في الاختبار** | «بناءً على البيانات المتاحة، لا توجد أي مهام مدرجة في جدولك حاليًا.» |
 
 <p align="center">
-  <img src="images/n8n-output-no-tasks.png" alt="مخرجات Generate Answer" width="560"><br>
-  <sub>مخرجات عقدة Generate Answer في n8n لنفس الاختبار</sub>
+  <img src="attachments/last-sync.png" alt="Last sync time" width="420"><br>
+  <sub>Last sync time</sub>
 </p>
 
-<details>
-<summary>🎤 نص الإلقاء</summary>
+## Database and Data Management
 
-اختبرت المساعد باستخدام طلب تجريبي يتضمن بيانات الطالب وسؤاله. وفي إحدى التجارب، عندما لم تكن هناك مهام ضمن البيانات المرسلة، أعاد المساعد إجابة توضح عدم وجود مهام مدرجة. هذا المثال يوضح أهمية أن تكون الإجابة مبنية على السياق الفعلي بدل تقديم معلومات غير موجودة.
+Supabase stores users, courses, tasks and assistant conversations, keeping each student's data organised and queryable by both the app and the AI workflow.
 
-</details>
+<p align="center">
+  <img src="images/supabase-tables.png" alt="Supabase Table Editor" width="760"><br>
+  <sub>Supabase Table Editor</sub>
+</p>
 
----
+<p align="center">
+  <img src="attachments/supabase-tables-attachment.png" alt="Supabase tables" width="760"><br>
+  <sub>Database tables</sub>
+</p>
 
-<a id="testing"></a>
+### Privacy
 
-## 🧪 الاختبار والتحقق من عمل النظام
+Row Level Security policies ensure no user can reach another user's data, and Google tokens stay on the server.
 
-### ما الذي تم اختباره؟
+<p align="center">
+  <img src="images/supabase-rls.png" alt="Row Level Security policies" width="860"><br>
+  <sub>Row Level Security policies</sub>
+</p>
 
-- [x] تسجيل الدخول والتعامل مع جلسة المستخدم.
-- [x] التنقل بين صفحات التطبيق.
-- [x] وظائف الواجهات والمسارات.
-- [x] الاحتفاظ ببعض البيانات بعد إعادة تحميل الصفحة.
-- [x] مزامنة بيانات Google Classroom.
-- [x] استقبال طلبات المساعد عبر Webhook.
-- [x] التحقق من المدخلات.
-- [x] استقبال رد من Gemini وإرجاعه بصيغة JSON.
+<p align="center">
+  <img src="attachments/supabase-rls-attachment.png" alt="RLS attachment" width="860"><br>
+  <sub>RLS policies</sub>
+</p>
 
-### دليل اختبار المساعد (Hoppscotch)
+## The AI Assistant
 
-تم إرسال طلب تجريبي عبر Hoppscotch، واستقبل سير العمل الطلب وأعاد ردًا ناجحًا.
+The student asks in ordinary language, for example "What tasks do I have tomorrow?", and the assistant answers from their actual stored data instead of guessing.
 
-**جسم الطلب المُرسل:**
+<p align="center">
+  <img src="images/assistant-chat.png" alt="Conversation with the AI assistant" width="760"><br>
+  <sub>Conversation with the AI assistant</sub>
+</p>
 
-<div dir="ltr">
+<p align="center">
+  <img src="attachments/assistant-task-question.png" alt="Asking the assistant about a task" width="760"><br>
+  <sub>Asking the assistant about a task</sub>
+</p>
 
-```json
-{
-  "user_id": "test-user",
-  "message": "هل عندي مهام؟",
-  "request_id": "test-002",
-  "conversation_id": "test-conversation",
-  "context": {
-    "courses": [],
-    "tasks": [],
-    "announcements": [],
-    "timezone": "Asia/Gaza",
-    "language": "ar"
-  }
-}
-```
+<p align="center">
+  <img src="attachments/assistant-workflow-reply.png" alt="Assistant workflow reply" width="760"><br>
+  <sub>The workflow reply inside the UniMate assistant</sub>
+</p>
 
-</div>
+## How the Assistant Works (n8n + Gemini)
 
-**حقول الرد الناجح:**
+The request is received, validated, and enriched with the student's context; Gemini generates the answer; the reply is formatted and returned. Every error has its own response path.
 
-| الحقل | المعنى |
-|---|---|
-| `ok` | حالة نجاح الطلب |
-| `reply` | نص إجابة المساعد |
-| `request_id` | معرّف الطلب |
-| `conversation_id` | معرّف المحادثة |
+<p align="center">
+  <img src="images/n8n-workflow.png" alt="n8n workflow" width="900"><br>
+  <sub>The n8n workflow</sub>
+</p>
+
+<p align="center">
+  <img src="attachments/n8n-workflow-attachment.png" alt="n8n workflow attachment" width="900"><br>
+  <sub>Workflow overview</sub>
+</p>
+
+## Prompt Engineering
+
+The instructions require the assistant to answer in Arabic and only from the available data, so it never invents tasks or deadlines.
+
+<p align="center">
+  <img src="images/n8n-generate-answer.png" alt="Generate Answer node" width="900"><br>
+  <sub>The Generate Answer node</sub>
+</p>
+
+<p align="center">
+  <img src="attachments/generate-answer-prompt.png" alt="Generate Answer prompt" width="900"><br>
+  <sub>The prompt inside Generate Answer</sub>
+</p>
+
+## AI Output
+
+When there were no tasks, the assistant clearly answered that no tasks were listed instead of inventing an answer.
+
+<p align="center">
+  <img src="images/n8n-output-no-tasks.png" alt="Generate Answer output" width="560"><br>
+  <sub>Generate Answer output</sub>
+</p>
+
+## Testing and Verification
+
+The interfaces and sync were tested, and a test request was sent from Hoppscotch. It returned a successful response containing `ok`, `reply`, `request_id` and `conversation_id`.
 
 <table>
   <tr>
-    <td align="center"><img src="images/hoppscotch-request.png" alt="طلب Hoppscotch" width="520"><br><sub>الطلب التجريبي المُرسل عبر Hoppscotch</sub></td>
-    <td align="center"><img src="images/n8n-workflow-output.png" alt="مخرجات سير العمل" width="320"><br><sub>مخرجات سير العمل في n8n</sub></td>
+    <td align="center"><img src="images/hoppscotch-request.png" alt="Hoppscotch request" width="520"><br><sub>Test request sent through Hoppscotch</sub></td>
+    <td align="center"><img src="images/n8n-workflow-output.png" alt="n8n workflow output" width="320"><br><sub>n8n workflow output</sub></td>
   </tr>
 </table>
 
-> **ملاحظة:** يجب التمييز بين نجاح اختبار سير العمل بشكل مستقل وبين اختبار التكامل النهائي من داخل واجهة التطبيق. لقطة المحادثة في قسم [المساعد الذكي](#assistant) تُظهر سؤالًا أُرسل من داخل التطبيق وردّ المساعد عليه.
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-لم أكتفِ ببناء الواجهات، بل عملت على اختبار أجزاء من النظام. اختبرت وظائف التطبيق والمزامنة، كما اختبرت سير عمل المساعد بشكل مستقل باستخدام Hoppscotch. ونجح الاختبار في إرسال السؤال إلى سير العمل واستقبال رد من Gemini. ويجب التمييز هنا بين نجاح اختبار سير العمل بشكل مستقل وبين اختبار التكامل النهائي من داخل واجهة التطبيق.
-
-</details>
-
----
-
-<a id="responsible"></a>
-
-## 🛡️ الذكاء الاصطناعي المسؤول والخصوصية
-
-**كيف راعيت الاستخدام المسؤول؟**
-
-| دقة الإجابات | حماية البيانات |
-|---|---|
-| تقليل الاعتماد على المعلومات غير المؤكدة | حماية بيانات المستخدمين من الوصول غير المصرح به |
-| عدم اختراع بيانات أو مواعيد | التحقق من هوية المستخدم على الخادم |
-| توضيح غياب المعلومات عند عدم توفرها | عدم إرسال كلمات المرور أو رموز الجلسات إلى نموذج الذكاء الاصطناعي |
-| | التعامل بحذر مع النصوص غير الموثوقة داخل البيانات |
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-لأن المشروع يتعامل مع بيانات جامعية شخصية، كان من الضروري الاهتمام بالخصوصية والأمان. لذلك اعتمدت على التحقق من هوية المستخدم وحماية البيانات داخل قاعدة البيانات، كما وضعت تعليمات للمساعد تمنعه من اختراع المعلومات أو التعامل مع النصوص الموجودة داخل الإعلانات والمهام على أنها أوامر موثوقة.
-
-</details>
-
----
-
-<a id="challenges"></a>
-
-## 🧗 التحديات والحلول
-
-| # | التحدي | التفاصيل |
-|:-:|---|---|
-| 1 | **ربط الخدمات المختلفة** | احتجت إلى تنسيق الاتصال بين Google Classroom وSupabase وn8n وGemini |
-| 2 | **إدارة البيانات** | كان من الضروري تنظيم البيانات ومنع تكرارها وربطها بالمستخدم الصحيح |
-| 3 | **المزامنة** | احتجت إلى جلب البيانات التعليمية وتحديثها داخل التطبيق |
-| 4 | **ضبط إجابات الذكاء الاصطناعي** | كان من المهم تقليل الإجابات غير المدعومة بالبيانات |
-| 5 | **الاختبار والتصحيح** | احتجت إلى اختبار كل جزء على حدة قبل الانتقال إلى الجزء التالي |
-
-> **الحل:** تقسيم العمل إلى أجزاء، والتأكد من عمل كل جزء قبل الانتقال إلى الجزء الذي يليه.
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-من أبرز التحديات أن المشروع لا يعتمد على تقنية واحدة، بل يربط عدة خدمات مختلفة. لذلك كان عليّ تقسيم العمل إلى أجزاء، والتأكد من عمل كل جزء قبل الانتقال إلى الجزء الذي يليه. كما احتجت إلى ضبط تعليمات المساعد حتى لا يقدم معلومات غير موجودة في البيانات.
-
-</details>
-
----
-
-<a id="conclusion"></a>
-
-## 🏁 الخلاصة والتطوير المستقبلي
-
-### ماذا حقق UniMate؟
-
-- ✅ بناء منصة جامعية عربية تجمع المعلومات الأساسية للطالب.
-- ✅ تنفيذ التكامل مع Google Classroom ومزامنة البيانات.
-- ✅ تنظيم البيانات باستخدام Supabase.
-- ✅ بناء سير عمل لمساعد ذكي باستخدام n8n وGemini.
-- ✅ اختبار استقبال الطلبات وإرجاع الإجابات من سير العمل.
-
-### التطوير المستقبلي
-
-- 🔜 توسيع اختبارات التكامل من داخل التطبيق.
-- 🔜 إضافة سجل محادثات للمساعد.
-- 🔜 تحسين الاقتراحات الذكية حسب حالة الطالب.
-- 🔜 تطوير التنبيهات والتذكيرات.
-- 🔜 إضافة تحليلات تساعد الطالب على متابعة إنجازه.
-
-<details>
-<summary>🎤 نص الإلقاء</summary>
-
-في النهاية، UniMate ليس مجرد واجهة لعرض المهام، بل محاولة لبناء تجربة جامعية أكثر تنظيمًا، تجمع البيانات وتسهّل الوصول إليها وتستفيد من الذكاء الاصطناعي لتقديم المساعدة. المشروع قابل للتطوير مستقبلًا بإضافة ميزات أكثر، وتحسين الاختبارات، وتوسيع قدرات المساعد الذكي.
-
-</details>
-
----
-
-<a id="pitch"></a>
-
-## ⏱️ خطة العرض التقديمي في 5 دقائق
-
-العرض فيه **19 شريحة**، والمدة الكلية **4:50** مع 10 ثوانٍ احتياط. في كل شريحة تُقال الفكرة فقط، والتفاصيل تظهر على الشريحة.
-
-| # | الشريحة | المدة | الوقت التراكمي | ماذا أقول |
-|:-:|---|:-:|:-:|---|
-| 1 | الغلاف | 10 ث | 0:10 | أقدّم لكم UniMate، رفيقك الجامعي: تطبيق ذكي ينظّم مهام الطالب ومساقاته في مكان واحد. |
-| 2 | المشكلة | 20 ث | 0:30 | المعلومات الجامعية موزعة على مساقات ومنصات مختلفة، وهذا التشتت يؤدي إلى نسيان المهام أو التأخر في تسليمها. |
-| 3 | الحل المقترح | 20 ث | 0:50 | UniMate يربط حساب الطالب بـ Google Classroom، ويعرض المساقات والمهام والإعلانات والتقويم في لوحة واحدة، مع مساعد ذكي يجيب من بيانات الطالب نفسه. |
-| 4 | الجمهور والأهداف | 15 ث | 1:05 | يستهدف طلاب الجامعات الذين يستخدمون Google Classroom، وهدفه توفير الوقت وتوضيح الأولويات بتجربة عربية كاملة. |
-| 5 | التصميم | 15 ث | 1:20 | واجهات بسيطة تدعم العربية من اليمين لليسار، بخط Cairo وألوان متناسقة، مع دعم الوضع الداكن. |
-| 6 | لقطات الواجهات | 10 ث | 1:30 | وهذه صفحات المهام والتقويم والإعدادات. *(أشيري إليها دون شرح)* |
-| 7 | التقنيات | 15 ث | 1:45 | الواجهة بـ React وTanStack Start وTypeScript، والبيانات في Supabase، والمساعد يعمل عبر n8n ونموذج Gemini. |
-| 8 | Google Classroom | 20 ث | 2:05 | بعد ربط الحساب، يجلب التطبيق المساقات والمهام والإعلانات ويحفظها، ويستطيع الطالب تحديثها بزر المزامنة كما ترون. |
-| 9 | Supabase | 15 ث | 2:20 | البيانات محفوظة في جداول منظمة، وكل سجل مرتبط بصاحبه. |
-| 10 | الخصوصية | 15 ث | 2:35 | فعّلت سياسات Row Level Security، فلا يصل أي مستخدم إلى بيانات غيره، ورموز Google تبقى على الخادم. |
-| 11 | المساعد الذكي | 20 ث | 2:55 | يسأل الطالب بلغته العادية، مثل: بكرا شو علي مهام؟ فيجيبه المساعد من بياناته الفعلية، كما في هذه اللقطة من التطبيق. |
-| 12 | سير العمل في n8n | 20 ث | 3:15 | الطلب يُستقبل، ثم يُتحقق منه ويُجهّز السياق، ثم يولّد Gemini الإجابة، ثم يُنسّق الرد ويُرجع. ولكل خطأ مسار رد خاص به. |
-| 13 | هندسة الأوامر | 15 ث | 3:30 | التعليمات تُلزم المساعد بالعربية وبالبيانات المتاحة فقط، فلا يخترع مهامًا أو مواعيد. |
-| 14 | المخرجات | 15 ث | 3:45 | عندما لم تكن هناك مهام، أجاب بوضوح أنه لا توجد مهام مدرجة، بدل أن يخترع إجابة. |
-| 15 | الاختبار | 20 ث | 4:05 | اختبرت الواجهات والمزامنة، وأرسلت طلبًا تجريبيًا من Hoppscotch، فرجع رد ناجح فيه ok وreply وrequest_id وconversation_id. |
-| 16 | الذكاء المسؤول | 10 ث | 4:15 | لا تُرسل كلمات المرور أو رموز الجلسات إلى الذكاء الاصطناعي، والتحقق من الهوية يتم على الخادم. |
-| 17 | التحديات | 15 ث | 4:30 | أصعب تحدٍّ كان ربط أربع خدمات معًا، والحل كان تقسيم العمل واختبار كل جزء قبل الانتقال للتالي. |
-| 18 | الخلاصة | 15 ث | 4:45 | أنجزت منصة عربية متكاملة، وأخطط لإضافة سجل محادثات وتنبيهات وتحليلات للإنجاز. |
-| 19 | شكرًا | 5 ث | 4:50 | شكرًا لاستماعكم، ويسعدني الإجابة عن أسئلتكم. |
-
-### نقاط التحقق من الوقت
-
-| بعد الشريحة | يجب أن تكون عند |
-|:-:|:-:|
-| 5 | 1:20 |
-| 10 | 2:35 |
-| 15 | 4:05 |
-| 19 | 4:50 |
-
-### نصائح للإلقاء
-
-- 🗣️ لا تقرئي الشريحة؛ قولي الجملة وأشيري إلى اللقطة.
-- ⏩ إذا تأخر الوقت، مرّي بسرعة على الشرائح 6 و9 و16 (شرائح لقطات ودعم).
-- 🖱️ في نسخة PowerPoint المتحركة تكفي ضغطة واحدة لكل شريحة، والحركات تعمل تلقائيًا.
-- ⏱️ تدرّبي مرتين على الأقل مع ساعة توقيت.
-- 📝 نص الإلقاء الكامل في ملاحظات المتحدث يحتاج قرابة 7 دقائق، فاعتمدي على الجمل القصيرة أعلاه.
-
----
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
-    <img src="images/logo-light.png" alt="UniMate" width="220">
-  </picture>
-  <br>
-  <b>شكرًا لحسن استماعكم</b> · هل لديكم أي أسئلة؟
+  <img src="attachments/hoppscotch.png" alt="Hoppscotch attachment" width="760"><br>
+  <sub>Hoppscotch test</sub>
 </p>
 
-</div>
+<p align="center">
+  <img src="attachments/task-1.png" alt="Task 1" width="760"><br>
+  <sub>Task 1</sub>
+</p>
+
+## Responsible AI and Privacy
+
+Passwords and session tokens are never sent to the AI, identity is verified on the server, and Row Level Security keeps every student's data private.
+
+## Challenges and Solutions
+
+The hardest challenge was connecting four services together. The solution was to split the work into parts and test each part before moving to the next.
+
+## Conclusion and Future Work
+
+UniMate delivers a complete Arabic platform that unifies courses, tasks, deadlines and an AI assistant. Planned future work includes a conversation history, notifications, and achievement analytics.
+
+## Attachments
+
+All project attachments are shown in their relevant sections above and stored in the [attachments folder](attachments).
