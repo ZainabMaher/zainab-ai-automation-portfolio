@@ -27,7 +27,7 @@ I believe AI is not just a tool for generating content. It can also help us desi
 ### Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/zainab-maher-2211553b6/
-- 🌐 Portfolio: [Your Portfolio]
+- 🌐 Portfolio: [zainab-portfolio-website](https://github.com/ZainabMaher/zainab-portfolio-website)
 - 📧 Email: zainab.maher.alsersawi@gmail.com
 - 🐙 GitHub: https://github.com/ZainabMaher
 
@@ -69,19 +69,19 @@ My background in design helps me consider not only how a system works, but also 
 
 # 🎯 Portfolio Overview
 
-This repository contains the projects I developed throughout the **AI Automation Course**.
+This repository contains the projects I developed as part of my AI automation practice.
 
 The projects demonstrate my progression from understanding real-world work to designing and building AI-powered systems.
 
 | Unit | Capability | Projects |
 |---|---|---|
-| [U1](01-Process%20%26%20Data%20Thinking) | Process & Data Thinking | [Course Project — AI Client Intake & Request Routing System](01-Process%20%26%20Data%20Thinking/Course-Project)<br>[Independent Project — Library Borrowing & Reservation Tracker](01-Process%20%26%20Data%20Thinking/Independent-Project) |
-| [U2](02-System%20Thinking) | AI-Powered Solution Building | [Course Project — SkillBridge Lite](02-System%20Thinking/Course-Project)<br>[Independent Project — Personal Portfolio Website](02-System%20Thinking/Independent-Project) |
-| [U3](03-Evaluation%20%26%20Diagnostic%20Thinking) | Quality Thinking | [Course Project — TaskBridge](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)<br>[Independent Project — Concept Atlas · أطلس المفاهيم](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project) |
-| [U4](04-Grounding%20Thinking) | Knowledge Grounding | [Course Project — TECHFIX](04-Grounding%20Thinking/Course-Project)<br>[Independent Project — Palestinian Worker Rights Assistant](04-Grounding%20Thinking/Independent-Project) |
-| [U5](05-Agent%20%26%20Decision%20Thinking) | Agent & Decision Thinking | [Course Project — XYZ Real Estate Agent](05-Agent%20%26%20Decision%20Thinking/Course-Project)<br>[Independent Project — Client Requests Agent](05-Agent%20%26%20Decision%20Thinking/Independent-Project) |
-| [U6](06-Automation%20%26%20Integration%20Thinking) | Automation & Integration Thinking | [Course Project — PlanCraft AI](06-Automation%20%26%20Integration%20Thinking/Course-Project) |
-| [U7](07-Reliability%20%26%20Production%20Thinking) | Reliability & Production Thinking | [Course Project — RAG with n8n](07-Reliability%20%26%20Production%20Thinking/Course-Project) |
+| [U1](01-Process%20%26%20Data%20Thinking) | Process & Data Thinking | [Project — AI Client Intake & Request Routing System](01-Process%20%26%20Data%20Thinking/Course-Project)<br>[Project — Library Borrowing & Reservation Tracker](01-Process%20%26%20Data%20Thinking/Independent-Project) |
+| [U2](02-System%20Thinking) | AI-Powered Solution Building | [Project — SkillBridge Lite](02-System%20Thinking/Course-Project)<br>[Project — Personal Portfolio Website](02-System%20Thinking/Independent-Project) |
+| [U3](03-Evaluation%20%26%20Diagnostic%20Thinking) | Quality Thinking | [Project — TaskBridge](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)<br>[Project — Concept Atlas · أطلس المفاهيم](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project) |
+| [U4](04-Grounding%20Thinking) | Knowledge Grounding | [Project — TECHFIX](04-Grounding%20Thinking/Course-Project)<br>[Project — Palestinian Worker Rights Assistant](04-Grounding%20Thinking/Independent-Project) |
+| [U5](05-Agent%20%26%20Decision%20Thinking) | Agent & Decision Thinking | [Project — XYZ Real Estate Agent](05-Agent%20%26%20Decision%20Thinking/Course-Project)<br>[Project — Client Requests Agent](05-Agent%20%26%20Decision%20Thinking/Independent-Project) |
+| [U6](06-Automation%20%26%20Integration%20Thinking) | Automation & Integration Thinking | [Project — PlanCraft AI](06-Automation%20%26%20Integration%20Thinking/Course-Project) |
+| [U7](07-Reliability%20%26%20Production%20Thinking) | Reliability & Production Thinking | [Project — RAG with n8n](07-Reliability%20%26%20Production%20Thinking/Course-Project) |
 | 🌟 | [UniMate — Featured Project](UniMate) | [Case study](UniMate/README.md) · [Live Demo](https://yalla-campus-companion.lovable.app) |
 
 ---
@@ -100,14 +100,14 @@ I learned how to understand real-world work, decompose processes, identify input
 
 #### 01 — AI Client Intake & Request Routing System
 
-**Type:** Guided Project
+**Type:** Project
 
 🔗 [View Project](01-Process%20%26%20Data%20Thinking/Course-Project)
 
 #### 02 — Library Borrowing & Reservation Tracker
 
 A library management automation system for handling book borrowing, reservations, and returns. Members submit requests in natural language through Google Forms, which are interpreted by AI. The system then checks the book’s availability and applies predefined business rules to make the appropriate decision. Records are updated, and email notifications are sent automatically. If an issue arises, the request is escalated to the librarian for review.
-**Type:** Independent Project
+
 
 🔗 [View Project](01-Process%20%26%20Data%20Thinking/Independent-Project)
 
@@ -125,12 +125,12 @@ I learned how to transform a problem into a system and use AI-powered tools to d
 
 #### 01 — SkillBridge Lite
 
-**Type:** Guided Project
+**Type:** Project
 
 🔗 [View Project](02-System%20Thinking/Course-Project)
 
 #### 02 — Personal Portfolio Website
-**Type:** Independent Project
+
 
 🔗 [View Project](02-System%20Thinking/Independent-Project)
 
@@ -148,7 +148,7 @@ I learned how to test AI-powered systems, identify failures, evaluate outputs, a
 
 #### 01 — TaskBridge
 
-**Type:** Guided Project
+**Type:** Project
 
 🔗 [View Project](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)
 
@@ -158,7 +158,7 @@ Concept Atlas is an interactive visual thinking workspace that allows users to c
 
 The project aims to transform scattered information into an interconnected network that helps users discover patterns, understand relationships, develop ideas, and organize knowledge in a flexible and creative way.
 
-**Type:** Independent Project
+
 
 🔗 [View Project](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project)
 
@@ -174,17 +174,17 @@ I learned how AI systems can work with external knowledge and how to design solu
 
 ### Projects
 
-#### 01 — AI Knowledge Assistant
+#### 01 — TECHFIX
 
-**Type:** Guided Project
+Arabic computer-troubleshooting assistant grounded in a knowledge base.
 
-⏳ In progress — project folder will be linked when added to this repository
+🔗 [View Project](04-Grounding%20Thinking/Course-Project)
 
-#### 02 — Client Requests Agent
+#### 02 — Palestinian Worker Rights Assistant
 
-**Type:** Independent Project
+Arabic assistant answering from Palestinian Labor Law.
 
-⏳ In progress — folder will be linked when the project is added
+🔗 [View Project](04-Grounding%20Thinking/Independent-Project)
 
 ---
 
@@ -200,13 +200,13 @@ I learned when an Agent is appropriate, how AI can make decisions, and how to ke
 
 #### 01 — XYZ Real Estate Agent
 
-**Type:** Guided Project
+**Type:** Project
 
 🔗 [View Project](05-Agent%20%26%20Decision%20Thinking/Course-Project)
 
-#### 02 — [Independent Project Name]
+#### 02 — Client Requests Agent
 
-**Type:** Independent Project
+Telegram agent that receives and organises client requests.
 
 🔗 [View Project](05-Agent%20%26%20Decision%20Thinking/Independent-Project)
 
@@ -226,15 +226,15 @@ I learned how AI-powered systems communicate with external applications, service
 
 Turns project ideas into structured, saved plans through a Lovable interface, an n8n AI workflow with Google Gemini, and Supabase storage.
 
-**Type:** Guided Project
+**Type:** Project
 
 🔗 [View Project](06-Automation%20%26%20Integration%20Thinking/Course-Project)
 
-#### 02 — [Independent Project Name]
+#### 02 — Next Project
 
-**Type:** Independent Project
 
-⏳ In progress — folder will be linked when the project is added
+
+Coming soon
 
 ---
 
@@ -250,15 +250,15 @@ I learned how to design AI-powered systems that handle errors, unexpected inputs
 
 #### 01 — RAG with n8n
 
-**Type:** Guided Project
+**Type:** Project
 
 🔗 [View Project](07-Reliability%20%26%20Production%20Thinking/Course-Project)
 
-#### 02 — [Independent Project Name]
+#### 02 — Next Project
 
-**Type:** Independent Project
 
-⏳ In progress — folder will be linked when the project is added
+
+Coming soon
 
 ---
 
@@ -272,17 +272,17 @@ I learned how to choose the right solution for a real-world problem by consideri
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — Next Project
 
-**Type:** Guided Project
+**Type:** Project
 
-⏳ In progress — folder will be linked when the project is added
+Coming soon
 
-#### 02 — [Independent Project Name]
+#### 02 — Next Project
 
-**Type:** Independent Project
 
-⏳ In progress — folder will be linked when the project is added
+
+Coming soon
 
 ---
 
