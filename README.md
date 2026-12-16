@@ -6,6 +6,22 @@
 
 ---
 
+# 🌟 Featured Projects
+
+## UniMate – رفيقك الجامعي
+
+Smart university platform bringing courses, tasks and deadlines from Google Classroom into one Arabic RTL experience, with an AI assistant powered by n8n and Gemini.
+
+**[▶ Live Demo](https://yalla-campus-companion.lovable.app)** · **[Case study](UniMate/README.md)**
+
+## Atlas of Concepts – أطلس المفاهيم
+
+Arabic concept-mapping app for visual thinking, study maps and flashcards.
+
+**[Open Atlas repository](https://github.com/ZainabMaher/screenshot-to-spark-5525)**
+
+---
+
 ## 👩‍💻 About Me
 
 Hi, I'm Zainab Alsersawi, a Multimedia student and Graphic Designer from Gaza, Palestine.
