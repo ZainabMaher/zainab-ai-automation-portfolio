@@ -135,14 +135,14 @@ I learned how to understand real-world work, decompose processes, identify input
 
 **Type:** Guided Project
 
-🔗 [View Project](https://drive.google.com/file/d/1oA-KHgSWEClw4MjnA38Y1wEtMJsdRlAh/view?usp=drive_link)
+🔗 [View Project](01-Process%20%26%20Data%20Thinking/Course-Project)
 
 #### 02 — Library Borrowing & Reservation Tracker
 
 A library management automation system for handling book borrowing, reservations, and returns. Members submit requests in natural language through Google Forms, which are interpreted by AI. The system then checks the book’s availability and applies predefined business rules to make the appropriate decision. Records are updated, and email notifications are sent automatically. If an issue arises, the request is escalated to the librarian for review.
 **Type:** Independent Project
 
-🔗 [View Project](https://github.com/ZainabMaher/ai-automation-course/tree/main/01-Process%20%26%20Data%20Thinking/Nova-Project/Library)
+🔗 [View Project](01-Process%20%26%20Data%20Thinking/Independent-Project)
 
 ---
 
@@ -160,12 +160,12 @@ I learned how to transform a problem into a system and use AI-powered tools to d
 
 **Type:** Guided Project
 
-🔗 [View Project](https://pixel-perfect-forge-325.lovable.app/)
+🔗 [View Project](02-System%20Thinking/Course-Project)
 
-#### 02 — Independent Project Name
+#### 02 — Personal Portfolio Website
 **Type:** Independent Project
 
-🔗 [View Project](./02-build-the-system/independent-project)
+🔗 [View Project](02-System%20Thinking/Independent-Project)
 
 ---
 
@@ -183,7 +183,7 @@ I learned how to test AI-powered systems, identify failures, evaluate outputs, a
 
 **Type:** Guided Project
 
-🔗 [View Project](https://pixel-perfect-forge-325.lovable.app)
+🔗 [View Project](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)
 
 #### 02 — Concept Atlas
 
@@ -193,7 +193,7 @@ The project aims to transform scattered information into an interconnected netwo
 
 **Type:** Independent Project
 
-🔗 [View Project](https://visual-style-snapshot.lovable.app)
+🔗 [View Project](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project)
 
 ---
 
@@ -211,13 +211,13 @@ I learned how AI systems can work with external knowledge and how to design solu
 
 **Type:** Guided Project
 
-🔗 [View Project](https://udify.app/chat/qMkPOOzbJdKz8VMC)
+⏳ In progress — project folder will be linked when added to this repository
 
-#### 02 — [Independent Project Name]
+#### 02 — Client Requests Agent
 
 **Type:** Independent Project
 
-🔗 [View Project](./04-ground-its-knowledge/independent-project)
+⏳ In progress — folder will be linked when the project is added
 
 ---
 
@@ -231,17 +231,17 @@ I learned when an Agent is appropriate, how AI can make decisions, and how to ke
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — XYZ Real Estate Agent
 
 **Type:** Guided Project
 
-🔗 [View Project](./05-control-its-agency/course-project)
+🔗 [View Project](05-Agent%20%26%20Decision%20Thinking/Course-Project)
 
 #### 02 — [Independent Project Name]
 
 **Type:** Independent Project
 
-🔗 [View Project](./05-control-its-agency/independent-project)
+🔗 [View Project](05-Agent%20%26%20Decision%20Thinking/Independent-Project)
 
 ---
 
@@ -259,13 +259,13 @@ I learned how AI-powered systems communicate with external applications, service
 
 **Type:** Guided Project
 
-🔗 [View Project](./06-connect-it-to-the-world/course-project)
+⏳ In progress — folder will be linked when the project is added
 
 #### 02 — [Independent Project Name]
 
 **Type:** Independent Project
 
-🔗 [View Project](./06-connect-it-to-the-world/independent-project)
+⏳ In progress — folder will be linked when the project is added
 
 ---
 
@@ -283,13 +283,13 @@ I learned how to design AI-powered systems that handle errors, unexpected inputs
 
 **Type:** Guided Project
 
-🔗 [View Project](./07-make-it-reliable/course-project)
+⏳ In progress — folder will be linked when the project is added
 
 #### 02 — [Independent Project Name]
 
 **Type:** Independent Project
 
-🔗 [View Project](./07-make-it-reliable/independent-project)
+⏳ In progress — folder will be linked when the project is added
 
 ---
 
@@ -307,13 +307,13 @@ I learned how to choose the right solution for a real-world problem by consideri
 
 **Type:** Guided Project
 
-🔗 [View Project](./08-engineer-the-right-solution/course-project)
+⏳ In progress — folder will be linked when the project is added
 
 #### 02 — [Independent Project Name]
 
 **Type:** Independent Project
 
-🔗 [View Project](./08-engineer-the-right-solution/independent-project)
+⏳ In progress — folder will be linked when the project is added
 
 ---
 
