@@ -1,415 +1,59 @@
-# 🚀 AI Automation Portfolio
+# U6 — CONNECT THE SYSTEMS
 
-> A professional portfolio documenting my journey in designing, building, testing, and improving AI-powered solutions.
+## Automation & Integration Thinking
 
-**AI Automation | AI-Powered Solutions | Workflow Automation | AI Agents**
+> Build the system, then connect it to the world.
 
----
-
-## 👩‍💻 About Me
-
-Hi, I'm Zainab Alsersawi, a Multimedia student and Graphic Designer from Gaza, Palestine.
-
-My background is in visual communication, graphic design, and creative problem-solving. I'm passionate about exploring how Artificial Intelligence and automation can transform ideas into practical solutions that solve real-world problems.
-
-I'm currently developing my skills in AI automation, AI-powered application building, workflow design, and AI agents. My goal is to combine my creative background with technical thinking to build useful, accessible, and human-centered digital solutions.
-
-I believe AI is not just a tool for generating content. It can also help us design better systems, reduce repetitive work, organize information, and make technology more useful.
-### My Focus
-
--  Graphic Design & Visual Communication
--  Creative Design & Digital Art
-- AI Automation & Intelligent Workflows
-- System Integration & No-Code Solutions
-- AI Agents
-- Creative Problem-Solving & Human-Centered Technology
-
-### Connect With Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/zainab-maher-2211553b6/
-- 🌐 Portfolio: [Your Portfolio]
-- 📧 Email: zainab.maher.alsersawi@gmail.com
-- 🐙 GitHub: https://github.com/ZainabMaher
+In this unit, I learn how systems talk to each other: interfaces, databases, webhooks, APIs and automation workflows working as one integrated solution instead of isolated tools.
 
 ---
 
-# 🧠 My Engineering Philosophy
+## 🎯 Capability
 
-I don't use AI just to generate solutions. I use it to understand problems, design systems, evaluate results, and improve what I build.
+**Automation & Integration Thinking**
 
-My approach is:
-
-Understand → Design → Build → Debug → Test → Explain → Improve
-
-I believe that working with AI requires more than writing prompts. It requires understanding the problem, making thoughtful design decisions, checking whether the solution works, and knowing when human judgment is necessary.
-
-My background in design helps me consider not only how a system works, but also how people experience and interact with it.
+The ability to connect a front end, a database and an AI workflow into one reliable system, with clear data flow and saved state at every step.
 
 ---
 
-# 🌟 Featured Project: UniMate – رفيقك الجامعي
+## 🧠 What I Learned
 
-> A smart university platform that brings courses, tasks, announcements and deadlines from Google Classroom into one Arabic RTL experience, with an AI assistant powered by n8n and Gemini.
-
-**[▶ Live Demo](https://yalla-campus-companion.lovable.app)** · **[Open the full UniMate case study →](UniMate/README.md)**
-
-<p align="center"><img src="UniMate/images/logo-light.png" alt="UniMate" width="420"></p>
-
-<table><tr>
-<td align="center"><img src="UniMate/images/app-tasks.jpg" width="400"><br><sub>Tasks</sub></td>
-<td align="center"><img src="UniMate/images/app-calendar.jpg" width="400"><br><sub>Calendar</sub></td></tr><tr>
-<td align="center"><img src="UniMate/images/assistant-chat.png" width="400"><br><sub>AI Assistant</sub></td>
-<td align="center"><img src="UniMate/images/n8n-workflow.png" width="400"><br><sub>n8n Workflow</sub></td></tr></table>
-
-**Stack:** React · TanStack Start · TypeScript · Tailwind CSS · Supabase · Google Classroom API · n8n · Google Gemini
-
-**All UniMate attachments:** [browse the attachments folder](UniMate/attachments)
+- **Webhooks:** Trigger workflows from external events.
+- **APIs and Integration:** Move data between Lovable, Supabase and n8n.
+- **Structured Output:** Make AI return clean fields a system can store and display.
+- **State and Status:** Save first, generate second, and track completion.
+- **Separation of Concerns:** Interface, data, automation and generation each own one job.
 
 ---
 
-# 🎯 Portfolio Overview
+## 🛠️ Projects
 
-This repository contains the projects I developed throughout the **AI Automation Course**.
+### 01 — Guided Project
 
-The projects demonstrate my progression from understanding real-world work to designing and building AI-powered systems.
+**PlanCraft AI: Build, Connect, Automate**
 
-| Unit | Capability | Projects |
-|---|---|---|
-| [U1](01-Process%20%26%20Data%20Thinking) | Process & Data Thinking | [Course Project — AI Client Intake & Request Routing System](01-Process%20%26%20Data%20Thinking/Course-Project)<br>[Independent Project — Library Borrowing & Reservation Tracker](01-Process%20%26%20Data%20Thinking/Independent-Project) |
-| [U2](02-System%20Thinking) | AI-Powered Solution Building | [Course Project — SkillBridge Lite](02-System%20Thinking/Course-Project)<br>[Independent Project — Personal Portfolio Website](02-System%20Thinking/Independent-Project) |
-| [U3](03-Evaluation%20%26%20Diagnostic%20Thinking) | Quality Thinking | [Course Project — TaskBridge](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)<br>[Independent Project — Concept Atlas · أطلس المفاهيم](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project) |
-| [U4](04-Grounding%20Thinking) | Knowledge Grounding | [Course Project — TECHFIX](04-Grounding%20Thinking/Course-Project)<br>[Independent Project — Palestinian Worker Rights Assistant](04-Grounding%20Thinking/Independent-Project) |
-| [U5](05-Agent%20%26%20Decision%20Thinking) | Agent & Decision Thinking | [Course Project — XYZ Real Estate Agent](05-Agent%20%26%20Decision%20Thinking/Course-Project)<br>[Independent Project — Client Requests Agent](05-Agent%20%26%20Decision%20Thinking/Independent-Project) |
-| 🌟 | [UniMate — Featured Project](UniMate) | [Case study](UniMate/README.md) · [Live Demo](https://yalla-campus-companion.lovable.app) |
+- **System:** A Lovable app that turns project ideas into structured plans through an n8n AI workflow, saved in Supabase.
+- **Integration Focus:** Webhook flow, structured AI output, and request/plan data model.
+- **Tools:** Lovable, n8n, Google Gemini, Supabase
 
----
+[Explore the Project](./Course-Project/)
 
-# 🧩 My Projects
+### 02 — Independent Project
 
-## U1 — UNDERSTAND THE WORK
-
-### Capability
-
-**Process & Data Thinking**
-
-I learned how to understand real-world work, decompose processes, identify inputs, design AI-powered decisions, and turn the solution into an automation.
-
-### Projects
-
-#### 01 — AI Client Intake & Request Routing System
-
-**Type:** Guided Project
-
-🔗 [View Project](01-Process%20%26%20Data%20Thinking/Course-Project)
-
-#### 02 — Library Borrowing & Reservation Tracker
-
-A library management automation system for handling book borrowing, reservations, and returns. Members submit requests in natural language through Google Forms, which are interpreted by AI. The system then checks the book’s availability and applies predefined business rules to make the appropriate decision. Records are updated, and email notifications are sent automatically. If an issue arises, the request is escalated to the librarian for review.
-**Type:** Independent Project
-
-🔗 [View Project](01-Process%20%26%20Data%20Thinking/Independent-Project)
+In progress.
 
 ---
 
-## U2 — BUILD THE SYSTEM
+## 🔍 Engineering Focus
 
-### Capability
-
-**AI-Powered Solution Building**
-
-I learned how to transform a problem into a system and use AI-powered tools to design and build an AI-powered application.
-
-### Projects
-
-#### 01 — SkillBridge Lite
-
-**Type:** Guided Project
-
-🔗 [View Project](02-System%20Thinking/Course-Project)
-
-#### 02 — Personal Portfolio Website
-**Type:** Independent Project
-
-🔗 [View Project](02-System%20Thinking/Independent-Project)
+1. How does data move between the interface, database and workflow?
+2. What is saved before, during and after AI generation?
+3. How do I make AI output structured enough to store and display?
+4. What happens when one part of the system fails?
+5. How does the user know the current status of their request?
 
 ---
 
-## U3 — PROVE IT WORKS
+## 📌 Key Takeaway
 
-### Capability
-
-**Quality Thinking**
-
-I learned how to test AI-powered systems, identify failures, evaluate outputs, and improve solution quality.
-
-### Projects
-
-#### 01 — TaskBridge
-
-**Type:** Guided Project
-
-🔗 [View Project](03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project)
-
-#### 02 — Concept Atlas
-
-Concept Atlas is an interactive visual thinking workspace that allows users to create freeform maps to organize ideas, information, and different types of entities, connecting them through meaningful relationships. Ideas, concepts, books, people, projects, and more can be represented as independent elements on an open canvas, with customizable details and flexible connections—without the hierarchical restrictions of traditional mind maps.
-
-The project aims to transform scattered information into an interconnected network that helps users discover patterns, understand relationships, develop ideas, and organize knowledge in a flexible and creative way.
-
-**Type:** Independent Project
-
-🔗 [View Project](03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project)
-
----
-
-## U4 — GROUND ITS KNOWLEDGE
-
-### Capability
-
-**Knowledge & Context Thinking**
-
-I learned how AI systems can work with external knowledge and how to design solutions that use relevant, controlled information.
-
-### Projects
-
-#### 01 — AI Knowledge Assistant
-
-**Type:** Guided Project
-
-⏳ In progress — project folder will be linked when added to this repository
-
-#### 02 — Client Requests Agent
-
-**Type:** Independent Project
-
-⏳ In progress — folder will be linked when the project is added
-
----
-
-## U5 — CONTROL ITS AGENCY
-
-### Capability
-
-**Agent & Decision Thinking**
-
-I learned when an Agent is appropriate, how AI can make decisions, and how to keep autonomous behavior controlled.
-
-### Projects
-
-#### 01 — XYZ Real Estate Agent
-
-**Type:** Guided Project
-
-🔗 [View Project](05-Agent%20%26%20Decision%20Thinking/Course-Project)
-
-#### 02 — [Independent Project Name]
-
-**Type:** Independent Project
-
-🔗 [View Project](05-Agent%20%26%20Decision%20Thinking/Independent-Project)
-
----
-
-## U6 — CONNECT IT TO THE WORLD
-
-### Capability
-
-**Integration Thinking**
-
-I learned how AI-powered systems communicate with external applications, services, APIs, and data sources.
-
-### Projects
-
-#### 01 — [Course Project Name]
-
-**Type:** Guided Project
-
-⏳ In progress — folder will be linked when the project is added
-
-#### 02 — [Independent Project Name]
-
-**Type:** Independent Project
-
-⏳ In progress — folder will be linked when the project is added
-
----
-
-## U7 — MAKE IT RELIABLE
-
-### Capability
-
-**Reliability Thinking**
-
-I learned how to design AI-powered systems that handle errors, unexpected inputs, failures, and operational risks.
-
-### Projects
-
-#### 01 — [Course Project Name]
-
-**Type:** Guided Project
-
-⏳ In progress — folder will be linked when the project is added
-
-#### 02 — [Independent Project Name]
-
-**Type:** Independent Project
-
-⏳ In progress — folder will be linked when the project is added
-
----
-
-## U8 — ENGINEER THE RIGHT SOLUTION
-
-### Capability
-
-**Solution Engineering**
-
-I learned how to choose the right solution for a real-world problem by considering the problem, users, constraints, AI capabilities, automation, reliability, and impact.
-
-### Projects
-
-#### 01 — [Course Project Name]
-
-**Type:** Guided Project
-
-⏳ In progress — folder will be linked when the project is added
-
-#### 02 — [Independent Project Name]
-
-**Type:** Independent Project
-
-⏳ In progress — folder will be linked when the project is added
-
----
-
-# 🛠️ Technical Toolkit
-
-Tools and technologies I worked with throughout the course:
-
-### AI & Automation
-
-- AI Automation
-- LLMs
-- AI Agents
-- Workflow Automation
-- Prompt Engineering
-
-### AI-Powered Application Building
-
-- AI App Builders
-- Lovable
-- Supabase
-
-### Automation & Integration
-
-- Zapier
-- APIs
-- Webhooks
-- External Services
-
-### Other Tools
-
-- GitHub
-- [Add your tools]
-
----
-
-# 📈 My Learning Journey
-
-My progression throughout the course:
-
-```text
-U1
-Understand the Work
-        ↓
-U2
-Build the System
-        ↓
-U3
-Prove It Works
-        ↓
-U4
-Ground Its Knowledge
-        ↓
-U5
-Control Its Agency
-        ↓
-U6
-Connect It to the World
-        ↓
-U7
-Make It Reliable
-        ↓
-U8
-Engineer the Right Solution
-```
-
----
-
-# 💡 Key Lessons
-
-Throughout the course, I learned that building with AI is not simply about generating outputs.
-
-It is about:
-
-- Understanding the real problem
-- Designing before building
-- Choosing the right level of automation
-- Knowing where AI should and should not be used
-- Controlling AI behavior
-- Testing assumptions
-- Handling failure
-- Connecting systems
-- Evaluating results
-- Improving continuously
-
-### My Most Important Lesson
-
-> **[Write your own most important lesson from the course.]**
-
----
-
-# 🚀 Beyond the Course
-
-This repository will continue to grow beyond the course.
-
-Future projects, experiments, and AI-powered solutions will be added here as I continue developing my skills.
-
-### Future Projects
-
-- [Project]
-- [Project]
-- [Project]
-
----
-
-# 📊 Portfolio Status
-
-| Area | Progress |
-|---|---|
-| Process & Data | ⬜ |
-| System Building | ⬜ |
-| Quality | ⬜ |
-| Knowledge | ⬜ |
-| Agency | ⬜ |
-| Integration | ⬜ |
-| Reliability | ⬜ |
-| Solution Engineering | ⬜ |
-
----
-
-# 📜 About This Repository
-
-This repository was developed as part of my journey through an **AI Automation Course**.
-
-The projects are presented as documented engineering work, including the problem, solution, tools, design decisions, implementation, testing, evidence, and lessons learned.
-
----
-
-## 👩‍💻 Author
-
-**Zainab Alsersawi**
-
-AI Automation | AI-Powered Solutions | Human-Centered Innovation
-
-[LinkedIn] · [GitHub] · [Portfolio]
+**A form alone is not a product, and a workflow alone has no users. Integration is where the value appears.**

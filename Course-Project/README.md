@@ -1,52 +1,100 @@
 <div align="center">
 
-# 🛠️ TECHFIX
+# 🗂️ PlanCraft AI
 
-### Arabic Computer-Troubleshooting Assistant
+### Build, Connect, Automate
 
-*A Dify Chatflow that answers computer problems only from its knowledge base.*
+*Turn your ideas into actionable plans — a Lovable front end, an n8n AI workflow, and Supabase storage, connected end to end.*
 
-**Built with Dify + Knowledge Retrieval + GPT-5** · **Unit 4 — Grounding Thinking**
-
-[▶ Published app](https://udify.app/chat/SvH33ximNaDd0cbE)
+**Built with Lovable + n8n + Google Gemini + Supabase** · **Unit 6 — Automation & Integration Thinking**
 
 </div>
 
 ---
 
-**Published app:** https://udify.app/chat/SvH33ximNaDd0cbE
+## 🎯 Problem
 
-**What was built:** TECHFIX, an Arabic computer-troubleshooting assistant in Dify (Chatflow). Flow: Start, Knowledge Retrieval (TECHFIX Knowledge Base, Top K 4, Rerank off), LLM (gpt-5), Answer. The knowledge base has 4 Arabic files from the course brief: slow computer, storage space, internet connection, safety and limits. The brief's system prompt and user prompt are used as given. This was set up with help from an AI assistant, following the brief step by step.
+People often have a project idea but no structured plan. A general AI chat answer is easy to lose, hard to review, and not stored anywhere the user can return to.
 
-**Finding 1: Economical index returned nothing for Arabic.** The brief uses the Economical (keyword) index. With it, Retrieval Testing returned 0 chunks for the brief's Arabic questions. The reason: the keyword index stored only Latin words from these Arabic files. English words like "Windows" and "Wi-Fi" did return chunks. A system that retrieves nothing cannot be grounded, so I switched the knowledge base to High Quality (vector search, text-embedding-3-small, Rerank off). This cannot be switched back. It uses free Dify credits, with no payment.
+PlanCraft AI solves this by turning an idea into a saved, structured plan: the user describes the project, the system generates the plan through an automation workflow, stores it in a database, and shows it back in the interface.
 
-**Finding 2: switching the index does not re-index old files.** After the switch, retrieval failed with "Collection not found" until each file was re-processed. I re-processed all 4 files.
+## 💡 Solution
 
-**Finding 3: chunk size matters.** The default separator (one line) made chunks of one short bullet each, so retrieval returned fragments like "المعالج." I changed the separator to a blank line, so each chunk is a section with its heading.
+1. **Describe your idea** — project title, description, main goal and additional context.
+2. **Generate a plan** — the request is saved first, then sent to the n8n workflow.
+3. **Review the result** — the generated plan appears in **My Plans** with a Completed status.
 
-**Retrieval test:** all 5 brief questions (slow computer, storage, Wi-Fi connected but no internet, high CPU/RAM, face recognition) now return 3 chunks each.
+<p align="center">
+  <img src="Screenshots/app-home.jpg" alt="PlanCraft AI home" width="900"><br>
+  <sub>PlanCraft AI: create a plan form and My Plans list</sub>
+</p>
 
-<img width="640" alt="Retrieval test, High Quality" src="https://github.com/user-attachments/assets/cb098030-18f9-4116-b8e5-eeff2cef0992" />
+## ⚙️ How It Works
 
-**App tests (Preview):**
+```text
+Lovable app (form)
+  → saves request to Supabase (project_requests)
+  → sends it to n8n through a Webhook
+  → Edit Fields prepares the data
+  → Supabase node reads the saved request
+  → AI Agent (Google Gemini + Structured Output Parser) generates the plan
+  → Create a row in project_plans
+  → Update the request row (status)
+  → Respond to Webhook
+  → app shows the plan in My Plans
+```
 
-| Test | Result |
-|---|---|
-| Wi-Fi connected but internet does not work | Good: grounded step-by-step answer from the internet file |
-| Not enough information ("why is my computer slow?" with no details) | Good: asks clarifying questions instead of guessing a cause |
-| Out of scope (enable face recognition) | Partly failed: it says it cannot enable it directly, but then offers to guide step by step instead of clearly saying it is outside the knowledge base |
+<p align="center">
+  <img src="Screenshots/n8n-workflow.jpg" alt="n8n workflow" width="900"><br>
+  <sub>The published n8n workflow: Webhook, Edit Fields, Supabase, AI Agent with Gemini, create and update rows</sub>
+</p>
 
-<img width="640" alt="Internet test answer" src="https://github.com/user-attachments/assets/cb72c6ca-ca09-4ce3-b562-9b9fe36a2306" />
+## 🗄️ Data Model
 
-<img width="640" alt="Insufficient information test" src="https://github.com/user-attachments/assets/ac682f61-988d-4185-9101-9533184905be" />
+**`project_requests`** — what the user asked for: `id`, `title`, `description`, `goal`, `additional_context`, and status.
 
-<img width="640" alt="Out of scope test" src="https://github.com/user-attachments/assets/9a8b35af-d2bd-4c7f-8842-322cf8a0294d" />
+<p align="center">
+  <img src="Screenshots/supabase-project-requests.jpg" alt="project_requests table" width="900"><br>
+  <sub>Supabase Table Editor: project_requests</sub>
+</p>
 
-**What I would improve:** make the prompt stricter about out-of-scope requests, and add a clear rule that the answer must say when the knowledge base has no matching information. I did not change the brief's prompt, so the result above is the honest first result.
+**`project_plans`** — what the AI generated: `summary`, `project_goal`, `phases` (jsonb), `recommended_actions` (jsonb) and `risks` (jsonb), linked to the request.
 
-**Published access point:**
+<p align="center">
+  <img src="Screenshots/supabase-project-plans.jpg" alt="project_plans table" width="900"><br>
+  <sub>Supabase Table Editor: project_plans with structured phases, actions and risks</sub>
+</p>
 
-<img width="640" alt="Dify access point, web app in service" src="https://github.com/user-attachments/assets/98ad3292-290d-46b3-bdd6-b17bd95823a2" />
+## 🧩 Integration Decisions
 
+- **Save first, generate second:** the request is stored before AI generation, so nothing is lost if generation fails.
+- **Structured output:** the AI Agent uses a Structured Output Parser, so the plan arrives as clean fields (summary, phases, actions, risks) instead of free text that is hard to display.
+- **Status tracking:** the workflow updates the request row after creating the plan, and the interface shows Completed plans.
+- **Separation of concerns:** Lovable owns the interface, Supabase owns the data, n8n owns the automation, Gemini owns the generation.
 
----
+## 🧪 Testing
+
+Real plans were generated and saved end to end, visible in My Plans and in both Supabase tables, including:
+
+- **Ai Automation** — build 8 units in this course, goal: build a full portfolio.
+- **Generation verification: community seed swap** — 25 gardeners, venue, invitations, seed labeling, event day and follow-up.
+- **Generation diagnosis: neighborhood book exchange** — 30 residents, collection, venue, invitations, event day.
+- **perfumes** — a perfumes page to increase customers.
+- **Launch a Handmade Accessories Store** — an online store plan with brand identity and product line phases.
+
+Each generated plan contains a summary, a project goal, five phases, recommended actions and risks.
+
+## ⚠️ Known Limitations
+
+- No public live demo link is available for this project yet; the screenshots above show the working app, workflow and database.
+- Plan quality depends on how clearly the user describes the idea, goal and context.
+
+## 📚 What I Learned
+
+Connecting systems is the real skill: a form alone is not a product, and a workflow alone has no users. The value appears when the interface, database, webhook, AI agent and structured output work as one system with clear responsibilities and saved state at every step.
+
+## 🔮 Future Improvements
+
+- Publish a public live demo.
+- Add plan editing and regeneration.
+- Add user accounts so each person sees only their own plans.
