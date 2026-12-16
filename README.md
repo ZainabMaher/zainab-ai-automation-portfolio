@@ -81,6 +81,7 @@ The projects demonstrate my progression from understanding real-world work to de
 | [U4](04-Grounding%20Thinking) | Knowledge Grounding | [Course Project — TECHFIX](04-Grounding%20Thinking/Course-Project)<br>[Independent Project — Palestinian Worker Rights Assistant](04-Grounding%20Thinking/Independent-Project) |
 | [U5](05-Agent%20%26%20Decision%20Thinking) | Agent & Decision Thinking | [Course Project — XYZ Real Estate Agent](05-Agent%20%26%20Decision%20Thinking/Course-Project)<br>[Independent Project — Client Requests Agent](05-Agent%20%26%20Decision%20Thinking/Independent-Project) |
 | [U6](06-Automation%20%26%20Integration%20Thinking) | Automation & Integration Thinking | [Course Project — PlanCraft AI](06-Automation%20%26%20Integration%20Thinking/Course-Project) |
+| [U7](07-Reliability%20%26%20Production%20Thinking) | Reliability & Production Thinking | [Course Project — RAG with n8n](07-Reliability%20%26%20Production%20Thinking/Course-Project) |
 | 🌟 | [UniMate — Featured Project](UniMate) | [Case study](UniMate/README.md) · [Live Demo](https://yalla-campus-companion.lovable.app) |
 
 ---
@@ -247,11 +248,11 @@ I learned how to design AI-powered systems that handle errors, unexpected inputs
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — RAG with n8n
 
 **Type:** Guided Project
 
-⏳ In progress — folder will be linked when the project is added
+🔗 [View Project](07-Reliability%20%26%20Production%20Thinking/Course-Project)
 
 #### 02 — [Independent Project Name]
 
